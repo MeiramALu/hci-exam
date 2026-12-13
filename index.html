@@ -4,48 +4,28 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>АКИ (HCI) сессия сұрақтарына жауаптар</title>
-<meta name="claude:search" content="Адам-компьютер интерфейсі (HCI) пәні бойынша 44 емтихан сұрағына қазақша жауаптар жинағы. Негізгі формулалар (Фиттс, Хик, MHP, SUS, A/B конверсия) бөлек шпаргалка ретінде берілген, әр сұрақ карточкада. Іздеу, бөлімдер бойынша навигация бар, ноутбук пен телефонда оқуға ыңғайлы. Шпаргалка, конспект, емтиханға дайындық.">
+<meta name="description" content="Адам-компьютер интерфейсі (HCI) пәні бойынша 44 емтихан сұрағына қарапайым тілмен жазылған қазақша жауаптар: қысқаша мәні, түсіндірме, мысал, есептер қадаммен.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#dff1f7,#06222e);--card:light-dark(#fff,#0b2f3e);--ink:light-dark(#06222e,#e3f2f7);--mute:light-dark(#4b6773,#93b3bf);--line:light-dark(#c4dde6,#17485a);--acc:#ff2e7e;--soft:light-dark(#eef8fb,#0a3646);--hd:"Space Grotesk",system-ui,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
 pre,.scroll,.tw{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:120px;scroll-behavior:smooth}
-h1,h2,h3{font-family:var(--hd);line-height:1.1;margin:0}
+h1,h2,h3{font-family:var(--hd);line-height:1.15;margin:0}
 .wrap{max-width:1000px;margin:0 auto;padding:0 16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}}
-</style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
-</head>
-<body>
 
-<style>
 .hero{background:var(--ink);color:var(--bg);padding:40px 0 34px}
 .hero h1{font-size:clamp(30px,6vw,48px);line-height:1.05;max-width:16ch}
-.hero p{margin:12px 0 22px;color:light-dark(#9cc6d4,#4b6773);max-width:60ch}
+.hero p{margin:12px 0 22px;color:light-dark(#9cc6d4,#4b6773);max-width:62ch}
 .fx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px}
 .fx div{background:light-dark(#0b3343,#cfe9f2);border-radius:12px;padding:14px 16px}
 .fx b{display:block;font:500 13px var(--hd);color:var(--acc);margin-bottom:4px}
 .fx span{font:600 16px/1.35 var(--hd)}
 .fx small{display:block;color:light-dark(#9cc6d4,#3d5a66);font-size:13px;margin-top:4px}
-</style>
-<header class="hero"><div class="wrap">
-<h1>АКИ (HCI) сессия сұрақтарына жауаптар</h1>
-<p>44 сұрақ, 6 бөлім. Жоғарыда – ең жиі керек формулалар, төменде – әр сұраққа қысқа жауап, есептер қадаммен шығарылған.</p>
-<div class="fx">
-<div><b>Фиттс заңы</b><span>MT = a + b·log₂(D/W + 1)</span><small>ID = log₂(D/W+1), бит</small></div>
-<div><b>Хик заңы</b><span>T = b·log₂(n + 1)</span><small>n – нұсқалар саны</small></div>
-<div><b>MHP реакциясы</b><span>τp + τc + τm ≈ 100+70+70 = 240 мс</span><small>Жұмыс жады 7±2</small></div>
-<div><b>SUS</b><span>(Σ тақ(x−1) + Σ жұп(5−x)) × 2,5</span><small>Орташа ≈ 68</small></div>
-<div><b>A/B тест</b><span>CR = тапсырыс / келуші</span><small>z = (p₂−p₁)/√[p(1−p)(1/n₁+1/n₂)]</small></div>
-<div><b>WCAG контраст</b><span>≥ 4,5:1 мәтін, ≥ 3:1 үлкен</span><small>POUR: P · O · U · R</small></div>
-</div>
-</div></header>
 
-<style>
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;flex-direction:column;gap:8px;padding-block:10px}
 .sr{display:flex;gap:8px;align-items:center}
@@ -55,13 +35,7 @@ h1,h2,h3{font-family:var(--hd);line-height:1.1;margin:0}
 .scroll{display:flex;gap:6px;scrollbar-width:none}.scroll::-webkit-scrollbar{display:none}
 .scroll a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:7px 12px;border-radius:999px;white-space:nowrap}
 .scroll a.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-</style>
-<nav class="bar" aria-label="Бөлімдер"><div class="wrap">
-<div class="sr"><input id="s" type="search" placeholder="Іздеу: Фиттс, SUS, WCAG, нөмір…" aria-label="Сұрақтарды іздеу" autocomplete="off"><output id="cnt"></output></div>
-<div class="scroll" id="nav"><a href="#b1">1–8 · Теория</a><a href="#b2">9–15 · Теория</a><a href="#b3">16–23 · Талдау</a><a href="#b4">24–30 · Талдау</a><a href="#b5">31–37 · Есептер</a><a href="#b6">38–44 · Есептер</a></div>
-</div></nav>
 
-<style>
 main{padding:26px 0 60px}
 .part{margin-bottom:38px}
 .part h2{font-size:clamp(24px,4vw,32px);margin:8px 0 16px}
@@ -69,8 +43,11 @@ main{padding:26px 0 60px}
 .q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px clamp(14px,3vw,26px);margin-bottom:14px}
 .q h3{font-size:clamp(18px,2.6vw,21px);display:flex;gap:12px;align-items:baseline;margin-bottom:8px}
 .n{flex:none;font:700 14px var(--hd);background:var(--acc);color:#fff;border-radius:8px;padding:3px 8px;min-width:34px;text-align:center}
-.a{max-width:78ch}.a p{margin:10px 0}.a ul,.a ol{padding-inline-start:22px;margin:8px 0}.a li{margin:4px 0}
-.a strong{font-weight:700}
+.ask{margin:0 0 12px;color:var(--mute);font-size:15px;line-height:1.5;border-inline-start:3px solid var(--line);padding-inline-start:12px;max-width:78ch}
+.tl{background:var(--soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px!important}
+.tl b{color:var(--acc)}
+.a{max-width:78ch}.a p{margin:10px 0}.a ul,.a ol{padding-inline-start:22px;margin:8px 0}.a li{margin:5px 0}
+.a h4{font:700 16px var(--hd);margin:16px 0 4px}
 .tw{margin:12px 0;border:1px solid var(--line);border-radius:10px;max-width:100%}
 table{border-collapse:collapse;width:100%;font-size:14.5px}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
@@ -79,963 +56,1108 @@ tr:last-child td{border-bottom:0}
 .a code{font:14px ui-monospace,Menlo,Consolas,monospace;background:var(--soft);padding:1px 5px;border-radius:5px}
 .code{position:relative;margin:12px 0}
 .code pre{background:#06222e;color:#e3f2f7;border-radius:10px;padding:14px 16px;margin:0;font-size:14px;line-height:1.5}
-.code pre code{background:none;padding:0;color:inherit;overflow-wrap:normal}
+.code pre code{background:none!important;padding:0!important;color:inherit;overflow-wrap:normal}
 .cp{position:absolute;top:8px;right:8px;font:600 13px Inter,sans-serif;background:#0b3343;color:#e3f2f7;border:1px solid #17485a;border-radius:8px;padding:6px 10px;min-height:32px;cursor:pointer}
+.calc{font:15px/1.7 ui-monospace,Menlo,Consolas,monospace;background:var(--soft);border-radius:10px;padding:10px 14px;margin:10px 0;overflow-x:auto;white-space:pre}
 .q.hid{display:none}.part.hid{display:none}
-mark{background:#ffd1e3;color:#06222e;border-radius:3px}
 .none{display:none;text-align:center;color:var(--mute);padding:30px}
 .top{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;border:0;background:var(--acc);color:#fff;font:700 20px var(--hd);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s}
 .top.show{opacity:1;pointer-events:auto}
 footer{color:var(--mute);font-size:13px;padding:0 0 40px}
 @media print{.bar,.top{display:none}.q{break-inside:avoid}}
 </style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero"><div class="wrap">
+<h1>АКИ (HCI) сессия сұрақтарына жауаптар</h1>
+<p>44 сұрақ, қарапайым тілмен. Әр карточкада: сұрақтың толық мәтіні → <b>Қысқаша</b> (негізгі ой) → түсіндірме мен мысал. Есептер қадаммен шығарылған.</p>
+<div class="fx">
+<div><b>Фиттс заңы</b><span>MT = a + b·log₂(D/W + 1)</span><small>Үлкен әрі жақын батырма тез басылады</small></div>
+<div><b>Хик заңы</b><span>T = b·log₂(n + 1)</span><small>Нұсқа көп болса, таңдау ұзақ</small></div>
+<div><b>MHP реакциясы</b><span>100 + 70 + 70 ≈ 240 мс</span><small>Көру + ойлау + қозғалыс. Жады 7±2</small></div>
+<div><b>SUS</b><span>(тақ: x−1, жұп: 5−x) Σ × 2,5</span><small>Орташа ≈ 68, 80+ өте жақсы</small></div>
+<div><b>A/B тест</b><span>Конверсия = тапсырыс / келуші</span><small>p &lt; 0,05 болса, айырма кездейсоқ емес</small></div>
+<div><b>WCAG контраст</b><span>≥ 4,5:1 мәтін, ≥ 3:1 үлкен</span><small>POUR: Perceivable, Operable, Understandable, Robust</small></div>
+</div>
+</div></header>
+
+<nav class="bar" aria-label="Бөлімдер"><div class="wrap">
+<div class="sr"><input id="s" type="search" placeholder="Іздеу: Фиттс, SUS, WCAG, нөмір…" aria-label="Сұрақтарды іздеу" autocomplete="off"><output id="cnt"></output></div>
+<div class="scroll" id="nav"><a href="#b1">1–8 · Теория</a><a href="#b2">9–15 · Теория</a><a href="#b3">16–23 · Талдау</a><a href="#b4">24–30 · Талдау</a><a href="#b5">31–37 · Есептер</a><a href="#b6">38–44 · Есептер</a></div>
+</div></nav>
+
 <main><div class="wrap">
-<section class="part" id="b1"><h2><span>1-бөлім · 1–8</span>Теория</h2><article class="q" id="q1"><h3><span class="n">1</span>HCI пәнінің мақсаты мен зерттеу объектілері</h3><div class="a"><p><strong>HCI (Human-Computer Interaction)</strong> – адам мен компьютерлік жүйенің өзара әрекеттесуін зерттейтін, интерфейстерді жобалау, бағалау және енгізу мәселелерімен айналысатын пәнаралық сала (информатика, психология, эргономика, дизайн).</p>
-<p><strong>Мақсаты:</strong> жүйені пайдалы (useful), қолдануға ыңғайлы (usable), қолжетімді және жағымды ету.</p>
-<p><strong>Зерттеу объектілері:</strong></p>
+
+<!-- ============ 1-БӨЛІМ ============ -->
+<section class="part" id="b1"><h2><span>1-бөлім · 1–8</span>Теория</h2>
+
+<article class="q" id="q1"><h3><span class="n">1</span>HCI пәнінің мақсаты мен зерттеу объектілері</h3>
+<p class="ask">Human-Computer Interaction (HCI) пәнінің мақсаты мен негізгі зерттеу объектілерін талдаңыз. Адам мен компьютердің өзара әрекеттесуін зерттеу пайдаланушыға бағытталған интерфейстерді жобалауға қалай ықпал ететінін нақты мысалдар арқылы түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> HCI – адам мен компьютер бір-бірімен қалай «тіл табысатынын» зерттейтін ғылым. Оның мақсаты – бағдарламаны адамға ыңғайлы ету, адамды бағдарламаға бейімдеу емес.</p>
+<p>HCI бірнеше ғылымды біріктіреді: информатика, психология, эргономика және дизайн.</p>
+<h4>Мақсаты: жүйе төрт қасиетке ие болуы керек</h4>
 <ul>
-<li>Адам – қабылдау, жады, назар, қозғалыс мүмкіндіктері, қателіктері.</li>
-<li>Компьютер – енгізу/шығару құрылғылары, интерфейс түрлері.</li>
-<li>Өзара әрекеттесу – диалог, тапсырма, контекст, кері байланыс.</li>
+<li><strong>Пайдалы</strong> – адамға шынымен керек мәселені шешеді.</li>
+<li><strong>Қолдануға оңай</strong> – тез үйренуге болады, қате аз жіберіледі.</li>
+<li><strong>Қолжетімді</strong> – көзі, құлағы, қолы нашар адамдар да пайдалана алады.</li>
+<li><strong>Жағымды</strong> – пайдаланғанда адамның көңілі түспейді.</li>
 </ul>
-<p><strong>Әсері (мысалдар):</strong> қысқа мерзімді жады шектеулі болғандықтан төлем формасы қадамдарға бөлінеді; Фиттс заңы бойынша мобильді «Сатып алу» батырмасы үлкен және саусақ жететін жерде; қателер көп болғандықтан «Болдырмау» (Undo) енгізіледі.</p></div></article><article class="q" id="q2"><h3><span class="n">2</span>Model Human Processor (MHP) – үш жүйе</h3><div class="a"><p>Card, Moran, Newell (1983) ұсынған модель: адамды ақпарат өңдейтін жүйе ретінде қарайды.</p>
+<h4>Нені зерттейді (3 объект)</h4>
+<ul>
+<li><strong>Адам</strong> – қалай көреді, есте сақтайды, назар аударады, қолын қаншалықты тез қозғайды, қай жерде қателеседі.</li>
+<li><strong>Компьютер</strong> – экран, пернетақта, тінтуір, сенсор, дауыс сияқты енгізу және шығару құралдары.</li>
+<li><strong>Олардың әрекеттесуі</strong> – адам не істейді, жүйе қалай жауап береді, бұл қандай жағдайда болады.</li>
+</ul>
+<h4>Пайдаланушыға бағытталған дизайнға әсері (мысалдар)</h4>
+<ul>
+<li>Адам бір мезетте шамамен 7 нәрсені ғана есте ұстайды. Сондықтан ұзын төлем формасын 3 қысқа қадамға бөледі.</li>
+<li>Саусақ тінтуірдей дәл емес. Сондықтан телефондағы «Сатып алу» батырмасы үлкен және бас бармақ оңай жететін төменгі жерде тұрады.</li>
+<li>Адам міндетті түрде қателеседі. Сондықтан «Болдырмау» батырмасы бар, ал жоюдан бұрын «Сенімдісіз бе?» деп сұрайды.</li>
+<li>Адам нәтижені көргісі келеді. Сондықтан банк қосымшасы аударымнан кейін «Ақша жіберілді» деген экран көрсетеді.</li>
+</ul>
+<p><strong>Негізгі ой:</strong> алдымен адамды зерттейміз, содан кейін соған сай интерфейс жасаймыз.</p>
+</div></article>
+
+<article class="q" id="q2"><h3><span class="n">2</span>Model Human Processor (MHP): үш жүйе</h3>
+<p class="ask">Model Human Processor моделінің үш жүйесін (сенсорлық, когнитивтік, моторлық) және олардың қызметін сипаттаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> MHP адамды компьютер сияқты қарастырады: көзі мен құлағы арқылы ақпаратты «енгізеді», миымен «өңдейді», қолымен «шығарады». Әр бөліктің өз жылдамдығы бар.</p>
+<p>Модельді Card, Moran және Newell 1983 жылы ұсынған.</p>
 <div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Жүйе</th>
-<th>Қызметі</th>
-<th>Цикл уақыты</th>
-</tr>
-</thead>
+<thead><tr><th>Жүйе</th><th>Не істейді</th><th>Уақыты</th><th>Мысал</th></tr></thead>
 <tbody>
-<tr>
-<td>Перцептивтік (сенсорлық)</td>
-<td>Сигналды қабылдап, көру/есту буферіне жазады</td>
-<td>τp ≈ 100 мс (50–200)</td>
-</tr>
-<tr>
-<td>Когнитивтік</td>
-<td>Жұмыс жадымен және ұзақ мерзімді жадымен жұмыс, шешім қабылдау</td>
-<td>τc ≈ 70 мс (25–170)</td>
-</tr>
-<tr>
-<td>Моторлық</td>
-<td>Шешімді қозғалысқа айналдырады</td>
-<td>τm ≈ 70 мс (30–100)</td>
-</tr>
-</tbody>
-</table></div>
-<p>Қарапайым реакция уақыты: <strong>T = τp + τc + τm ≈ 100 + 70 + 70 = 240 мс</strong>.</p></div></article><article class="q" id="q3"><h3><span class="n">3</span>Сенсорлық, жұмыс және ұзақ мерзімді жады</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Түрі</th>
-<th>Сыйымдылық</th>
-<th>Сақталу уақыты</th>
-<th>Интерфейске әсері</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Сенсорлық (иконикалық, эхоикалық)</td>
-<td>Үлкен</td>
-<td>Көру ≈ 200 мс, есту ≈ 1,5–3 с</td>
-<td>Анимация, кері байланыс тез болу керек (&lt;100 мс)</td>
-</tr>
-<tr>
-<td>Жұмыс (қысқа мерзімді)</td>
-<td>7±2 элемент (Миллер), қазіргі баға ≈ 4±1 «чанк»</td>
-<td>10–30 с</td>
-<td>Мәзірде 5–7 пункт, нөмірді топтау (8 777 123 45 67), қадамдық формалар</td>
-</tr>
-<tr>
-<td>Ұзақ мерзімді</td>
-<td>Шектеусіз</td>
-<td>Ұзақ</td>
-<td>Еске түсіру емес, тану (recognition over recall); стандартты иконкалар, консистенттілік</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q4"><h3><span class="n">4</span>Когнитивтік жүктеме</h3><div class="a"><p><strong>Когнитивтік жүктеме</strong> – тапсырманы орындауға жұмсалатын жұмыс жадының көлемі (Свеллер). Түрлері:</p>
-<ul>
-<li><strong>Ішкі (intrinsic)</strong> – тапсырманың өз күрделілігі.</li>
-<li><strong>Сыртқы (extraneous)</strong> – нашар дизайннан туатын артық жүктеме (азайту керек).</li>
-<li><strong>Пайдалы (germane)</strong> – түсінуге, схема құруға кететін жүктеме.</li>
-</ul>
-<p>Жүктеме жоғары болса: ақпаратты қабылдау баяулайды, қате көбейеді, шешім қабылдау нашарлайды.</p>
-<p><strong>Азайту тәсілдері:</strong> ақпаратты топтау (chunking); прогрессивті ашу (progressive disclosure); әдепкі мәндер (default); автотолтыру; бір экранда бір негізгі әрекет; таныс белгілер; қадамдар индикаторы (1/3, 2/3).</p></div></article><article class="q" id="q5"><h3><span class="n">5</span>Фиттс заңы</h3><div class="a"><p>Нысанға жету уақыты оның қашықтығы мен өлшеміне тәуелді.</p>
-<p><strong>MT = a + b · log₂(D/W + 1)</strong>, мұндағы <strong>ID = log₂(D/W + 1)</strong> – қиындық индексі (бит).</p>
-<ul>
-<li>MT – қозғалыс уақыты (мс);</li>
-<li>D – нысанға дейінгі қашықтық;</li>
-<li>W – нысанның ені;</li>
-<li>a, b – эксперименттік тұрақтылар (құрылғыға тәуелді).</li>
-</ul>
-<p><strong>Қорытынды:</strong> D азайса немесе W артса – MT азаяды. Сондықтан: маңызды батырмалар үлкен; жиі қолданылатын элементтер жақын; экран шеттері мен бұрыштары «шексіз ені» бар (macOS мәзірі); контекстік мәзір курсор жанында ашылады; мобильдіде нысан ≥ 44–48 px.</p>
-<p><strong>Мысал:</strong> a = 100 мс, b = 150 мс/бит, D = 240, W = 30 → ID = log₂9 = 3,17 бит → MT ≈ 575 мс.</p></div></article><article class="q" id="q6"><h3><span class="n">6</span>Хик заңы (Хик–Хайман)</h3><div class="a"><p>Таңдау уақыты нұсқалар санына логарифмдік тәуелді.</p>
-<p><strong>T = b · log₂(n + 1)</strong> (кейде T = a + b·log₂(n + 1))</p>
-<ul>
-<li>n – тең ықтимал нұсқалар саны; b – бір битке кететін уақыт.</li>
-</ul>
-<p>Нұсқалар көбейген сайын уақыт өседі, бірақ сызықтық емес. Қолданылуы: мәзір пункттерін азайту, топтау, маңызды әрекетті бөлектеу. Нұсқалар реттелген (алфавит) болса заң жақсы орындалады; іздеу керек болса уақыт сызықтық өседі.</p></div></article><article class="q" id="q7"><h3><span class="n">7</span>Ментальды модель мен концептуалдық модель</h3><div class="a"><ul>
-<li><strong>Ментальды модель</strong> – пайдаланушының жүйе қалай жұмыс істейді деп ойлайтын ішкі түсінігі (тәжірибеге негізделген, толық емес болуы мүмкін).</li>
-<li><strong>Концептуалдық модель</strong> – жобалаушы жасаған жүйенің ресми моделі (объектілер, әрекеттер, байланыстар).</li>
-<li><strong>Жүйе бейнесі (system image)</strong> – интерфейс арқылы көрінетін бөлігі; пайдаланушы модельді тек осы арқылы құрады (Норман).</li>
-</ul>
-<p><strong>Айырмашылық:</strong> концептуалдық модель – дизайнердікі, ментальды модель – пайдаланушынікі. Олар сәйкес келмесе – қате. Мысал: «Себет» иконкасы – файлды жою емес, уақытша сақтау (метафора модельдерді жақындатады).</p></div></article><article class="q" id="q8"><h3><span class="n">8</span>Норманның 7 кезеңі: тауарды себетке қосу</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Кезең</th>
-<th>Мақсат / әрекет</th>
-<th>Мүмкін қиындық</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1. Мақсат құру</td>
-<td>Кроссовка сатып алу</td>
-<td>–</td>
-</tr>
-<tr>
-<td>2. Ниет (жоспарлау)</td>
-<td>Тауарды себетке қосу</td>
-<td>Себет пен «Қазір сатып алу» айырмасы түсініксіз</td>
-</tr>
-<tr>
-<td>3. Әрекет тізбегін анықтау</td>
-<td>Өлшемді таңдау → «Себетке» басу</td>
-<td>Өлшем таңдау міндетті екені көрінбейді</td>
-</tr>
-<tr>
-<td>4. Орындау</td>
-<td>Батырманы басу</td>
-<td>Батырма кішкентай, төменде жасырын</td>
-</tr>
-<tr>
-<td>5. Жүйе күйін қабылдау</td>
-<td>Иконкадағы сан өзгерді ме</td>
-<td>Кері байланыс жоқ</td>
-</tr>
-<tr>
-<td>6. Интерпретация</td>
-<td>«Тауар қосылды» деп түсіну</td>
-<td>Хабарлама тез жоғалады</td>
-</tr>
-<tr>
-<td>7. Мақсатпен салыстыру</td>
-<td>Себетте дұрыс өлшеммен тұр ма</td>
-<td>Себетке өту ыңғайсыз</td>
-</tr>
-</tbody>
-</table></div>
-<p>1–4 кезең – <strong>орындау</strong> жағы, 5–7 – <strong>бағалау</strong> жағы.</p></div></article></section><section class="part" id="b2"><h2><span>2-бөлім · 9–15</span>Теория</h2><article class="q" id="q9"><h3><span class="n">9</span>Орындау алшақтығы және бағалау алшақтығы</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th></th>
-<th>Орындау алшақтығы (Gulf of Execution)</th>
-<th>Бағалау алшақтығы (Gulf of Evaluation)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Мәні</td>
-<td>Пайдаланушы не істегісі келеді мен жүйе ұсынатын әрекеттердің арасындағы айырма: «Қалай істеймін?»</td>
-<td>Жүйенің күйі мен пайдаланушының оны түсінуінің арасындағы айырма: «Не болды? Сәтті ме?»</td>
-</tr>
-<tr>
-<td>Мобильді мысал</td>
-<td>Профиль суретін ауыстыру батырмасы жасырын (тек суретті ұзақ басу арқылы)</td>
-<td>Төлемнен кейін ешқандай растау жоқ, ақша кетті ме – белгісіз</td>
-</tr>
-<tr>
-<td>Азайту жолы</td>
-<td>Көрінетін батырмалар, түсінікті белгілер, аффордансалар, сигнификаторлар, стандартты паттерндер</td>
-<td>Лезде кері байланыс, күй индикаторы, «Төлем сәтті өтті» экраны, прогресс-бар</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q10"><h3><span class="n">10</span>Гештальт принциптері</h3><div class="a"><ul>
-<li><strong>Жақындық</strong> – бір-біріне жақын элементтер бір топ ретінде қабылданады. Мысал: формадағы өріс атауы өзінің өрісіне жақын тұрады.</li>
-<li><strong>Ұқсастық</strong> – түсі, пішіні бірдей элементтер байланысты деп қабылданады. Мысал: барлық сілтемелер көк түсті.</li>
-<li><strong>Тұйықтық</strong> – ми толық емес пішінді толықтырады. Мысал: үзік сызықты логотиптер, прогресс-шеңбер.</li>
-<li><strong>Үздіксіздік</strong> – көз сызық не қисық бойымен жүреді. Мысал: көлденең карусель, қадамдар сызығы.</li>
-<li>Қосымша: <strong>ортақ аймақ</strong> (карточка ішіндегі элементтер – бір топ), <strong>фигура/фон</strong> (модальды терезе).</li>
-</ul></div></article><article class="q" id="q11"><h3><span class="n">11</span>Ақпараттық архитектура (IA)</h3><div class="a"><p><strong>IA</strong> – контентті ұйымдастыру, атау және табу ғылымы. Розенфельд–Морвилл бойынша 4 жүйе:</p>
-<ol>
-<li><strong>Ұйымдастыру жүйесі</strong> – контентті топтау (санат, бренд, мақсат бойынша).</li>
-<li><strong>Таңбалау жүйесі (labeling)</strong> – мәзір, санат атаулары.</li>
-<li><strong>Навигация жүйесі</strong> – ғаламдық мәзір, жергілікті мәзір, нан үгінділері (breadcrumbs), фильтрлер.</li>
-<li><strong>Іздеу жүйесі</strong> – іздеу жолағы, автотолтыру, нәтижелерді сүзу.</li>
-</ol>
-<p><strong>Өзара байланысы:</strong> ұйымдастыру таңбалауды анықтайды, таңбалар навигацияда көрінеді, іздеу навигацияны толықтырады.</p>
-<p><strong>Интернет-дүкен құрылымы:</strong> Басты бет → Санаттар (Электроника → Смартфондар → Бренд) → Тауар карточкасы → Себет → Тапсырыс. Фасеттік фильтрлер (баға, бренд, рейтинг), breadcrumbs, іздеу + автотолтыру, санаттар саны 7±2. Құрылымды карточкалық сұрыптау (card sorting) және tree testing арқылы тексереді.</p></div></article><article class="q" id="q12"><h3><span class="n">12</span>Persona және CJM</h3><div class="a"><ul>
-<li><strong>Persona</strong> – зерттеу деректері негізінде жасалған типтік пайдаланушының ойдан шығарылған бейнесі: аты, жасы, мақсаттары, қиындықтары, мінез-құлқы, цитата. <strong>Мақсаты:</strong> команда «кім үшін жасаймыз?» сұрағына бірдей жауап береді, шешімдер пайдаланушыға бағытталады.</li>
-<li><strong>CJM (Customer Journey Map)</strong> – пайдаланушының қызметпен өзара әрекетінің кезеңдер бойынша картасы: кезең, әрекет, ой, эмоция, байланыс нүктелері, мәселелер, мүмкіндіктер. <strong>Мақсаты:</strong> «ауыр нүктелерді» (pain points) тауып, тәжірибені жақсарту.</li>
-</ul></div></article><article class="q" id="q13"><h3><span class="n">13</span>Low-fi, Mid-fi, Hi-fi прототиптер</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Деңгей</th>
-<th>Сипаты</th>
-<th>Артықшылығы</th>
-<th>Шектеуі</th>
-<th>Кезеңі</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Low-fi</td>
-<td>Қағаз эскиз, сұр блоктар</td>
-<td>Тез, арзан, көп идеяны тексеруге болады</td>
-<td>Нақты дизайн көрінбейді, интерактив жоқ</td>
-<td>Идея, IA, бастапқы флоу</td>
-</tr>
-<tr>
-<td>Mid-fi</td>
-<td>Цифрлық wireframe, сұр түсте, негізгі навигация</td>
-<td>Құрылым мен флоуды тексеру, жеңіл өзгерту</td>
-<td>Визуалды стиль жоқ</td>
-<td>Құрылымды бекіту, алғашқы юзабилити-тест</td>
-</tr>
-<tr>
-<td>Hi-fi</td>
-<td>Нақты түс, шрифт, контент, анимация (Figma)</td>
-<td>Нақты тәжірибеге жақын, әзірлеушіге беруге дайын</td>
-<td>Қымбат, өзгерту ұзақ</td>
-<td>Финалды тест, әзірлеуге беру</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q14"><h3><span class="n">14</span>WCAG 2.2: POUR принциптері және WAI-ARIA</h3><div class="a"><ul>
-<li><strong>P – Perceivable (қабылданатын):</strong> alt мәтін, субтитр, контраст ≥ 4,5:1 (кәдімгі мәтін), ≥ 3:1 (үлкен мәтін).</li>
-<li><strong>O – Operable (басқарылатын):</strong> барлығы пернетақтамен қолжетімді, көрінетін фокус, нысан өлшемі ≥ 24×24 px (2.5.8), жеткілікті уақыт.</li>
-<li><strong>U – Understandable (түсінікті):</strong> анық тіл, болжанатын әрекет, қате туралы түсінікті хабар.</li>
-<li><strong>R – Robust (берік):</strong> дұрыс семантикалық HTML, көмекші технологиялармен үйлесім.</li>
-</ul>
-<p>Деңгейлері: A, AA (әдетте талап етіледі), AAA.</p>
-<p><strong>WAI-ARIA</strong> – стандартты HTML жеткіліксіз болғанда экран оқу құралдарына қосымша семантика беретін атрибуттар: <code>role</code> (рөлі: dialog, tab), <code>aria-label</code> (атауы), <code>aria-expanded</code>, <code>aria-live</code> (динамикалық жаңарту). Ереже: мүмкін болса, алдымен нативті HTML элемент.</p></div></article><article class="q" id="q15"><h3><span class="n">15</span>Нильсеннің 10 эвристикасы</h3><div class="a"><ol>
-<li>Жүйе күйінің көрінуі.</li>
-<li>Жүйе мен нақты әлемнің сәйкестігі.</li>
-<li>Пайдаланушы бақылауы мен еркіндігі (Undo/Redo).</li>
-<li>Біркелкілік және стандарттар.</li>
-<li>Қателердің алдын алу.</li>
-<li>Еске түсіру емес, тану.</li>
-<li>Икемділік және тиімділік (жылдам пернелер).</li>
-<li>Эстетикалық және минималистік дизайн.</li>
-<li>Қателерді тануға, диагностикалауға және түзетуге көмек.</li>
-<li>Анықтама және құжаттама.</li>
-</ol></div></article></section><section class="part" id="b3"><h2><span>3-бөлім · 16–23</span>Талдау сұрақтары</h2><article class="q" id="q16"><h3><span class="n">16</span>MHP параметрлерінің жобалау шешімдеріне әсері</h3><div class="a"><ul>
-<li><strong>τp ≈ 100 мс</strong> → жүйенің жауабы 100 мс-тан тез болса, «лезде» қабылданады. Кері байланыс (батырма басылуы, hover) ≤ 100 мс болуы керек.</li>
-<li><strong>Толық реакция ≈ 240 мс</strong> → анимацияның ұзақтығы 200–300 мс; одан ұзақ – «баяу».</li>
-<li><strong>Уақыт шекаралары (Нильсен):</strong> 0,1 с – лезде; 1 с – ой үзілмейді; 10 с – назар жоғалады (&gt; 1 с болса спиннер, &gt; 10 с болса прогресс-бар және «болдырмау»).</li>
-<li><strong>Жұмыс жады 7±2 (4±1 чанк)</strong> → мәзір/табта 5–7 пункт, бір экранда аз таңдау, маңызды деректі экраннан экранға тасымалдау (пайдаланушы жатта сақтамауы керек).</li>
-<li><strong>Ұзақ мерзімді жады</strong> → таныс белгілер, стандартты орналасу.</li>
-</ul></div></article><article class="q" id="q17"><h3><span class="n">17</span>Фиттс және Хик заңдарының байланысы</h3><div class="a"><p>Жалпы таңдау уақыты: <strong>T = T_Хик (шешім) + T_Фиттс (қозғалыс)</strong> = b·log₂(n+1) + a + b'·log₂(D/W+1).</p>
-<p><strong>Шектеулері:</strong></p>
-<ul>
-<li>Фиттс – бір өлшемді, тінтуір/саусақпен нысанға жету; көз бен ойлау уақытын ескермейді, қисық траекторияда дәл емес.</li>
-<li>Хик – нұсқалар тең ықтимал және таныс болса ғана; іздеу (бейтаныс тізім) кезінде уақыт сызықтық өседі.</li>
-</ul>
-<p><strong>Интерфейске әсері:</strong> көп пунктті жалпақ мәзір Хик бойынша ұзағырақ, бірақ терең иерархия (көп клик) Фиттс бойынша ұзағырақ → <strong>кең әрі таяз</strong> мәзір көбінесе тиімді. Жиі қолданылатын элементтер үлкен және жақын (Фиттс), нұсқалар саны аз әрі топталған (Хик). Радиалды (pie) мәзір екеуін де жақсартады: барлық нұсқа курсордан бірдей қашықтықта.</p></div></article><article class="q" id="q18"><h3><span class="n">18</span>Алшақтықтар Норман циклінің қай кезеңінде туындайды</h3><div class="a"><ul>
-<li><strong>Орындау алшақтығы</strong> – 2–4 кезеңдер (ниет → әрекет тізбегін анықтау → орындау). Себебі: әрекет көрінбейді, басқару элементтері түсініксіз. <strong>Қысқарту:</strong> аффордансалар мен сигнификаторлар, табиғи сәйкестендіру (mapping), шектеулер (constraints), стандарттар, мәтіндік белгілер.</li>
-<li><strong>Бағалау алшақтығы</strong> – 5–7 кезеңдер (қабылдау → интерпретация → салыстыру). Себебі: кері байланыс жоқ немесе түсініксіз. <strong>Қысқарту:</strong> лезде кері байланыс, жүйе күйінің индикаторы, түсінікті хабарламалар, нәтиже алдын ала көрінісі (preview).</li>
-</ul></div></article><article class="q" id="q19"><h3><span class="n">19</span>Көрнекі иерархия, гештальт және навигация (IA контекстінде)</h3><div class="a"><ul>
-<li><strong>Көрнекі иерархия</strong> (өлшем, түс, контраст, орналасу) IA-дағы маңыздылық деңгейін көзге көрсетеді: H1 → H2 → мәтін, негізгі батырма → қосымша.</li>
-<li><strong>Гештальт</strong> IA-дағы топтарды визуалды түрде білдіреді: бір санаттағы сілтемелер жақын және ұқсас (жақындық, ұқсастық), бөлімдер ортақ аймақта.</li>
-<li><strong>Навигациялық паттерндер</strong> (табтар, бүйір мәзір, breadcrumbs, гамбургер) IA құрылымын жүзеге асырады.</li>
-</ul>
-<p><strong>Байланыс:</strong> IA – «не қайда тұр» (логикалық құрылым), көрнекі иерархия мен гештальт – «оны қалай көреміз», навигация – «қалай өтеміз». Біреуі бұзылса, жақсы IA да пайдаланушыға түсініксіз болады.</p></div></article><article class="q" id="q20"><h3><span class="n">20</span>Пайдаланушыны зерттеу және талаптар инженериясы</h3><div class="a"><ul>
-<li><strong>Интервью</strong> → нақты қажеттіліктер мен мәселелер → функционалдық талаптар және User Story: «[рөл] ретінде мен [мақсат] үшін [әрекет] жасағым келеді».</li>
-<li><strong>Persona</strong> → талаптардың басымдығы (кім үшін маңызды), функционалдық емес талаптар (құрылғы, сауаттылық деңгейі).</li>
-<li><strong>CJM</strong> → «ауыр нүктелер» → жаңа талаптар мен жақсарту мүмкіндіктері.</li>
-</ul>
-<p><strong>Жоба сапасына әсері:</strong> қажетсіз функциялар азаяды, кейінгі өзгерістер құны төмендейді (қатені ерте табу арзан), қабылдау тестілеуінің критерийлері нақтыланады, пайдаланушы қанағаттанушылығы артады.</p></div></article><article class="q" id="q21"><h3><span class="n">21</span>Low-fi, Mid-fi, Hi-fi – қай кезеңде</h3><div class="a"><p>(13-сұрақтағы кестені қара.) Қысқаша: <strong>Low-fi</strong> – талаптар мен идея кезеңі (арзан, көп нұсқа); <strong>Mid-fi</strong> – IA мен навигацияны бекіту, алғашқы юзабилити-тест; <strong>Hi-fi</strong> – визуалды дизайн, финалды тест, әзірлеушіге беру. Ереже: дәлдік деңгейі шешімнің тұрақтылығына сәйкес өседі – ерте кезеңде hi-fi жасау уақытты босқа кетіреді, ал пайдаланушылар оны «дайын» деп қабылдап, сынды аз айтады.</p></div></article><article class="q" id="q22"><h3><span class="n">22</span>Atomic Design, дизайн-жүйе және UI-kit</h3><div class="a"><ul>
-<li><strong>Atomic Design</strong> (Brad Frost): атомдар (батырма, input, түс) → молекулалар (іздеу жолағы) → организмдер (header) → шаблондар → беттер. Бұл – әдістеме.</li>
-<li><strong>Дизайн-жүйе</strong> – токендер (түс, шрифт, аралық), компоненттер, қолдану ережелері мен құжаттама; бүкіл өнімнің «бірыңғай ақиқат көзі».</li>
-<li><strong>UI-kit / кітапхана</strong> (Material UI, Ant Design, Tailwind) – дайын компоненттер мен стильдердің жүзеге асырылуы. Material UI мен Ant Design – дайын React-компоненттер; Tailwind – utility-класстар, компоненттерді өзің құрастырасың.</li>
-</ul>
-<p><strong>Біртұтастыққа әсері:</strong> бір компонент бір рет жасалып, бәрінде қайталанады → консистенттілік (Нильсеннің 4-эвристикасы), әзірлеу жылдамдығы, қолжетімділік бір жерде шешіледі, өзгерістер барлық бетке бірден таралады.</p></div></article><article class="q" id="q23"><h3><span class="n">23</span>Қолжетімділік (a11y) және инклюзивті дизайн</h3><div class="a"><ul>
-<li><strong>a11y</strong> – мүмкіндігі шектеулі адамдар қолдана алуы (стандартқа сәйкестік, WCAG).</li>
-<li><strong>Инклюзивті дизайн</strong> – кеңірек тәсіл: әртүрлі адамдарды (жас, тіл, уақытша шектеулер – сынған қол, жарқын күн) басынан ескеру. a11y – оның бір бөлігі.</li>
-</ul>
-<p><strong>WCAG 2.2 талаптарының әсері:</strong></p>
+<tr><td>Сенсорлық (перцептивтік)</td><td>Көз бен құлақ сигналды қабылдап, қысқа уақытқа сақтайды</td><td>≈ 100 мс</td><td>Экранда жасыл шам жанғанын көру</td></tr>
+<tr><td>Когнитивтік</td><td>Ми ойлайды: есіне түсіреді, салыстырады, шешім қабылдайды</td><td>≈ 70 мс</td><td>«Жасыл болса, басу керек» деп шешу</td></tr>
+<tr><td>Моторлық</td><td>Шешімді қимылға айналдырады: қол, саусақ, көз қозғалады</td><td>≈ 70 мс</td><td>Батырманы басу</td></tr>
+</tbody></table></div>
+<p>Ең қарапайым реакция уақыты осы үшеуінің қосындысы: <strong>100 + 70 + 70 ≈ 240 мс</strong>.</p>
+<p><strong>Неге керек:</strong> интерфейс адамның осы үш «процессорының» жылдамдығына сай болуы керек. Мысалы, жүйе 100 мс-тан баяу жауап берсе, адам кідірісті байқайды.</p>
+</div></article>
+
+<article class="q" id="q3"><h3><span class="n">3</span>Сенсорлық, жұмыс және ұзақ мерзімді жады</h3>
+<p class="ask">Адамның сенсорлық, жұмыс және ұзақ мерзімді жадысының ерекшеліктерін салыстырыңыз. Пайдаланушы интерфейсін жобалау кезінде осы жады түрлерінің ерекшеліктерін ескерудің маңыздылығын нақты мысалдар арқылы түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> жады үш қабаттан тұрады. Сенсорлық жады өте қысқа сақтайды, жұмыс жадына өте аз нәрсе сыяды, ал ұзақ мерзімді жады үлкен, бірақ одан еске түсіру қиын. Интерфейс үшеуін де жеңілдетуі керек.</p>
 <div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Шектеу</th>
-<th>Талап</th>
-<th>Мысал</th>
-</tr>
-</thead>
+<thead><tr><th>Жады түрі</th><th>Қанша сыяды</th><th>Қанша уақыт сақтайды</th><th>Интерфейсте не істейміз</th></tr></thead>
 <tbody>
-<tr>
-<td>Көру</td>
-<td>Контраст ≥ 4,5:1, alt мәтін, масштабтау 200%, түске ғана сүйенбеу</td>
-<td>Экран оқу құралы (NVDA, VoiceOver) суретті сипаттайды</td>
-</tr>
-<tr>
-<td>Есту</td>
-<td>Субтитр, транскрипт, дыбыстық сигналдың көрнекі баламасы</td>
-<td>Бейнелекцияда субтитр</td>
-</tr>
-<tr>
-<td>Қозғалыс</td>
-<td>Пернетақтамен басқару, көрінетін фокус, нысан ≥ 24×24 px (2.5.8), сүйреуге балама (2.5.7)</td>
-<td>Tab арқылы барлық элементке жету</td>
-</tr>
-<tr>
-<td>Когнитивтік (2.2 жаңа)</td>
-<td>Қайта енгізуді талап етпеу (3.3.7), қолжетімді аутентификация (3.3.8), тұрақты анықтама орны (3.2.6)</td>
-<td>Құпиясөзді қоюға (paste) рұқсат</td>
-</tr>
-</tbody>
-</table></div></div></article></section><section class="part" id="b4"><h2><span>4-бөлім · 24–30</span>Талдау сұрақтары</h2><article class="q" id="q24"><h3><span class="n">24</span>MVC, MVP, MVVM және Flux/Redux</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Паттерн</th>
-<th>Құрылымы</th>
-<th>Дерек ағыны</th>
-<th>Қашан таңдау керек</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>MVC</td>
-<td>Model – View – Controller</td>
-<td>Controller модельді өзгертеді, View модельден оқиды; байланыс екі жақты болуы мүмкін</td>
-<td>Серверлік веб (Django-ның MTV нұсқасы, Rails)</td>
-</tr>
-<tr>
-<td>MVP</td>
-<td>Model – View – Presenter</td>
-<td>View пассивті, барлық логика Presenter-де</td>
-<td>Android (ескі), WinForms; unit-тест оңай</td>
-</tr>
-<tr>
-<td>MVVM</td>
-<td>Model – View – ViewModel</td>
-<td>Екі жақты байланыстыру (data binding)</td>
-<td>WPF, Vue, Angular, SwiftUI; форма көп UI</td>
-</tr>
-<tr>
-<td>Flux/Redux</td>
-<td>Action → Dispatcher/Reducer → Store → View</td>
-<td><strong>Бір бағытты</strong> ағын, бір орталық күй (store)</td>
-<td>Күйі күрделі, көп компонент бір деректі қолданатын SPA (React)</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Негіздеме:</strong> шағын/серверлік жоба – MVC; тестіленетін UI – MVP; биндинг қолдайтын фреймворк – MVVM; ортақ күйі көп үлкен клиенттік қосымша – Redux (күй болжамды, жөндеу оңай, бірақ шаблондық код көп).</p></div></article><article class="q" id="q25"><h3><span class="n">25</span>Физикалық UI мен экрандық интерфейс</h3><div class="a"><ul>
-<li><strong>Физикалық UI</strong> – батырмалар, энкодерлер, ауыстырғыштар, LED, шағын дисплей; тактильді кері байланыс, экранға қарамай басқаруға болады.</li>
-<li><strong>Экрандық UI</strong> – графикалық, икемді, көп ақпарат, бағдарламалық түрде өзгереді.</li>
-</ul>
-<p><strong>Микроконтроллер шектеулері және шешімдер:</strong></p>
+<tr><td>Сенсорлық (көз, құлақ)</td><td>Көп, бірақ әлі өңделмеген</td><td>Көру ≈ 0,2 с, есту ≈ 2–3 с</td><td>Жүйе бірден жауап берсін: батырма басылғаны 0,1 с ішінде көрінсін</td></tr>
+<tr><td>Жұмыс (қысқа мерзімді)</td><td>7±2 элемент (қазіргі баға ≈ 4 топ)</td><td>10–30 с</td><td>Мәзірде 5–7 пункт. Нөмірді топтап жазу: 8 777 123 45 67. SMS кодын өздігінен қою</td></tr>
+<tr><td>Ұзақ мерзімді</td><td>Шексіз</td><td>Жылдар бойы</td><td>Таныс белгілер (🔍 іздеу, 🛒 себет). Есте сақтатпай, көріп тануға мүмкіндік беру</td></tr>
+</tbody></table></div>
+<h4>Неге маңызды: мысалдар</h4>
 <ul>
-<li>Төмен ажыратымдылық (128×64 OLED) → қысқа мәтіндер, 4–6 жол, иконкалар, бір экранда бір тапсырма.</li>
-<li>Аз батырма / энкодер → иерархиялық мәзір, айналдыру = навигация, қысқа басу = таңдау, ұзақ басу = артқа.</li>
-<li>Аз жады мен есептеу қуаты → қарапайым графика, буфер, анимациясыз немесе минималды.</li>
-<li>Механикалық шу → дірілді сүзу (debounce) 5–20 мс.</li>
-<li>Кері байланыс → LED, зуммер, курсор/инверсия.</li>
-</ul></div></article><article class="q" id="q26"><h3><span class="n">26</span>CLI, API, киоск және автомобильдік интерфейстер</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Интерфейс</th>
-<th>Пайдаланушы</th>
-<th>Контекст</th>
-<th>Негізгі талап</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>CLI</td>
-<td>Әзірлеуші, админ</td>
-<td>Терминал, автоматтандыру</td>
-<td>Жылдамдық, скрипттеу, <code>--help</code>, түсінікті қателер</td>
-</tr>
-<tr>
-<td>API</td>
-<td>Бағдарламашы (код)</td>
-<td>Жүйелер арасында</td>
-<td>Құжаттама, консистенттілік, нұсқалау, қате кодтары</td>
-</tr>
-<tr>
-<td>Киоск</td>
-<td>Кез келген адам, алғаш рет</td>
-<td>Қоғамдық орын, тұрып, асығыс</td>
-<td>Өте қарапайым, үлкен батырмалар, нұсқаулықсыз түсінікті, таймаут</td>
-</tr>
-<tr>
-<td>Автомобильдік</td>
-<td>Жүргізуші</td>
-<td>Назар жолда, қауіпсіздік</td>
-<td>Ең аз назар аудару (бір қарау ≤ 2 с), дауыс, физикалық батырмалар, жүріс кезінде шектеу</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q27"><h3><span class="n">27</span>Эвристикалық бағалау, Cognitive Walkthrough, зертханалық тестілеу</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Әдіс</th>
-<th>Кім жүргізеді</th>
-<th>Не табады</th>
-<th>Құны</th>
-<th>Қашан</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Эвристикалық бағалау</td>
-<td>3–5 сарапшы, Нильсен эвристикалары бойынша</td>
-<td>Жалпы юзабилити мәселелері</td>
-<td>Төмен, жылдам</td>
-<td>Ерте кезең, прототип</td>
-</tr>
-<tr>
-<td>Cognitive Walkthrough</td>
-<td>Сарапшылар, тапсырманы қадамдап, 4 сұрақпен</td>
-<td>Жаңа пайдаланушының үйренуі</td>
-<td>Төмен</td>
-<td>Алғаш қолданатын жүйе (киоск)</td>
-</tr>
-<tr>
-<td>Зертханалық тестілеу</td>
-<td>Нақты пайдаланушылар (5–8) + модератор</td>
-<td>Нақты мінез-құлық, метрикалар</td>
-<td>Жоғары</td>
-<td>Hi-fi прототип, релиз алдында</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Таңдау критерийлері:</strong> жоба кезеңі, бюджет пен уақыт, пайдаланушыларға қол жетімділік, мақсат (үйренгіштік / жалпы сапа / сандық дерек). Тиімді стратегия: алдымен эвристика (арзан мәселелерді жою), содан кейін пайдаланушылармен тест.</p></div></article><article class="q" id="q28"><h3><span class="n">28</span>Task Success Rate, Time on Task, Error Rate және SUS/UMUX</h3><div class="a"><ul>
-<li><strong>Task Success Rate</strong> = (сәтті орындалған тапсырмалар / барлық тапсырмалар) × 100% – тиімділік (effectiveness).</li>
-<li><strong>Time on Task</strong> – тапсырмаға кеткен орташа уақыт – өнімділік (efficiency).</li>
-<li><strong>Error Rate</strong> = қателер саны / мүмкін қате жағдайлары – сенімділік.</li>
-<li><strong>SUS</strong> (10 сұрақ, 0–100) / <strong>UMUX</strong> (4 сұрақ), <strong>UMUX-Lite</strong> (2 сұрақ) – субъективті қанағаттану (satisfaction).</li>
+<li><strong>Жұмыс жады:</strong> сайт кодты бір экранда көрсетіп, келесі экранда енгізуді сұраса, адам оны ұмытып қалады. Сондықтан код өздігінен толтырылады немесе көшіру батырмасы болады.</li>
+<li><strong>Жұмыс жады:</strong> 20 өрісі бар форма адамды шатастырады. Оны «Жеке деректер → Жеткізу → Төлем» қадамдарына бөлеміз.</li>
+<li><strong>Ұзақ мерзімді жады:</strong> барлық қосымшада ⚙ белгісі баптауларды білдіреді. Адам оны іздемей-ақ табады, себебі бұрыннан біледі.</li>
+<li><strong>Ұзақ мерзімді жады:</strong> күрделі құпиясөзді есте сақтау қиын, сондықтан «Мені есте сақта» мен Face ID бар.</li>
+<li><strong>Сенсорлық жады:</strong> хабарлама 1 секундта жоғалып кетсе, адам оны оқып үлгермейді. Маңызды хабар кемінде 4–5 секунд тұруы керек.</li>
 </ul>
-<p><strong>Толықтыруы:</strong> ISO 9241-11 бойынша юзабилити = тиімділік + өнімділік + қанағаттану. Объективті метрикалар «не болды», сауалнама «қалай сезінді» дегенді көрсетеді. Мысалы, сәттілік 90%, бірақ SUS 50 – пайдаланушы орындады, бірақ қиналды.</p></div></article><article class="q" id="q29"><h3><span class="n">29</span>Heatmap, сессия журналы, ұстап қалу, A/B тест</h3><div class="a"><ul>
-<li><strong>Heatmap</strong> – қайда басады, қайда айналдырады (НЕ болып жатқанын көрсетеді).</li>
-<li><strong>Сессия журналы / жазбасы</strong> – нақты пайдаланушы жолы, ҚАЛАЙ және НЕГЕ тоқтағанын түсіндіреді.</li>
-<li><strong>Ұстап қалу (retention) және тарту (engagement)</strong> – ұзақ мерзімді әсер (DAU/MAU, N-күндік retention).</li>
-<li><strong>A/B тест</strong> – екі нұсқаның қайсысы жақсы екенін сандық, себептік түрде дәлелдейді.</li>
-</ul>
-<p><strong>Бірлесіп жұмыс істеуі:</strong> heatmap және журналдар → гипотеза → A/B тест → нәтижені тексеру → retention арқылы ұзақ мерзімді әсерді бақылау. A/B тек «қай нұсқа жақсы» дейді, «неге» – сапалық деректер.</p></div></article><article class="q" id="q30"><h3><span class="n">30</span>VUI, NUI, жест, Spatial Computing, нейроинтерфейстер</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Интерфейс</th>
-<th>Когнитивтік мәселелер</th>
-<th>Эргономикалық мәселелер</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>VUI (дауыстық)</td>
-<td>Функциялар көрінбейді (discoverability), жұмыс жадына жүктеме (тізімді естіп есте сақтау), тану қателері</td>
-<td>Шулы орта, құпиялылық, екпін/тіл</td>
-</tr>
-<tr>
-<td>NUI / жест</td>
-<td>Жестер «табиғи» емес, оларды есте сақтау керек; кері байланыс жоқ</td>
-<td>«Горилла қолы» – қол тез шаршайды, кездейсоқ іске қосылу</td>
-</tr>
-<tr>
-<td>Spatial Computing (AR/VR)</td>
-<td>Ақпарат асқынуы, кеңістікте бағдарлау</td>
-<td>Киберауру (cybersickness), шлемнің салмағы, көз шаршауы</td>
-</tr>
-<tr>
-<td>Нейроинтерфейс (BCI)</td>
-<td>Ойды шоғырландыру қажет, жоғары когнитивтік жүктеме, дәлдік төмен</td>
-<td>Инвазивтілік, сенсорлар ыңғайсыз, калибрлеу, этика мен құпиялылық</td>
-</tr>
-</tbody>
-</table></div>
-<p>Классикалық GUI-мен салыстырғанда: GUI-де мүмкіндіктер көрінеді (recognition), жаңа интерфейстерде көбіне еске түсіру (recall) керек, ал кері байланыс әлсіз.</p></div></article></section><section class="part" id="b5"><h2><span>5-бөлім · 31–37</span>Есептер мен практикалық тапсырмалар</h2><article class="q" id="q31"><h3><span class="n">31</span>Реакция уақытының орташа мәні</h3><div class="a"><p>Деректер: 310, 285, 340, 295, 320 мс.</p>
+</div></article>
+
+<article class="q" id="q4"><h3><span class="n">4</span>Когнитивтік жүктеме</h3>
+<p class="ask">Когнитивтік жүктеме ұғымын талдап, оның интерфейс жобалаудағы пайдаланушының ақпаратты қабылдау, өңдеу және шешім қабылдау процестеріне әсерін түсіндіріңіз. Когнитивтік жүктемені азайтуға бағытталған интерфейс жобалау тәсілдерін нақты мысалдармен негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> когнитивтік жүктеме – тапсырманы орындағанда миға түсетін «салмақ». Ол ауыр болған сайын адам баяу ойлайды және жиі қателеседі. Дизайнердің міндеті – артық салмақты алып тастау.</p>
+<h4>Үш түрі (Свеллер)</h4>
 <ul>
-<li>Қосынды: 310 + 285 + 340 + 295 + 320 = 1550 мс</li>
-<li><strong>Орташа: x̄ = 1550 / 5 = 310 мс</strong></li>
-<li>Ауытқулар: 0, −25, +30, −15, +10 → квадраттар қосындысы = 0 + 625 + 900 + 225 + 100 = 1850</li>
-<li>Стандартты ауытқу: s = √(1850 / 4) = √462,5 ≈ <strong>21,5 мс</strong>; диапазон 285–340 мс.</li>
+<li><strong>Ішкі</strong> – тапсырманың өзі қиын (мысалы, салық есептеу). Оны толық жою мүмкін емес.</li>
+<li><strong>Сыртқы</strong> – нашар дизайннан келетін артық салмақ: шашыраңқы батырмалар, түсініксіз сөздер, жарнама. <em>Дизайнер дәл осыны азайтады.</em></li>
+<li><strong>Пайдалы</strong> – жаңа нәрсені түсінуге, үйренуге жұмсалатын күш.</li>
 </ul>
-<p><strong>Түсіндіру:</strong> 310 мс MHP бойынша қарапайым реакциядан (≈240 мс) сәл жоғары – пайдаланушы кішкене шешім қабылдап отыр. Шашырау аз (≈7%), яғни нәтиже тұрақты. Жобалауға: жүйе жауабы 100 мс-тан аспауы керек, әйтпесе жалпы кідіріс сезіледі; уақыт шектеулері (таймер) кемінде орташа + 2s ≈ 350 мс-тан ұзақ болуы тиіс.</p></div></article><article class="q" id="q32"><h3><span class="n">32</span>Фиттс заңы бойынша есеп</h3><div class="a"><p>MT = a + b·ID, ID = log₂(D/W + 1); a = 100 мс, b = 150 мс/бит.</p>
-<p><strong>W = 30 px:</strong> ID = log₂(240/30 + 1) = log₂9 = 3,17 бит → MT = 100 + 150·3,17 = <strong>575,5 мс</strong></p>
-<p><strong>W = 60 px:</strong> ID = log₂(240/60 + 1) = log₂5 = 2,32 бит → MT = 100 + 150·2,32 = <strong>448,3 мс</strong></p>
-<p><strong>Қорытынды:</strong> батырма енін 2 есе үлкейткенде уақыт ≈127 мс-қа (≈22%) азаяды. Тәуелділік логарифмдік, сондықтан сызықты емес: енін екі еселеу уақытты екі есе қысқартпайды. Маңызды батырмаларды үлкейту тиімді, бірақ шексіз үлкейтудің мәні жоқ.</p></div></article><article class="q" id="q33"><h3><span class="n">33</span>Хик заңы бойынша есеп</h3><div class="a"><p>T = b·log₂(n + 1), b = 150 мс.</p>
+<h4>Үш процеске әсері</h4>
 <ul>
-<li><strong>n = 7:</strong> T = 150·log₂8 = 150·3 = <strong>450 мс</strong></li>
-<li><strong>n = 15:</strong> T = 150·log₂16 = 150·4 = <strong>600 мс</strong></li>
+<li><strong>Қабылдау:</strong> экранда тым көп нәрсе болса, адам маңыздысын байқамай қалады.</li>
+<li><strong>Өңдеу:</strong> көп ақпаратты бір мезетте есте ұстау керек болса, адам шатасады.</li>
+<li><strong>Шешім қабылдау:</strong> нұсқа тым көп болса, адам ұзақ ойланады немесе ештеңе таңдамай кетіп қалады.</li>
 </ul>
-<p>Тармақтар саны 2 еседен көп өскенде уақыт тек 150 мс-қа (+33%) артады (логарифмдік өсу). Бірақ 15 тармақ жұмыс жадын асырады (7±2) және іздеу қажет болса уақыт сызықтық өседі.</p>
-<p><strong>Мәзірді қайта құру:</strong> 15 тармақты мағыналық 3–4 топқа бөлу (бөлгіш сызықтармен), жиі қолданылатындарды жоғарыға шығару, сирек қолданылатындарды «Тағы» ішіне жасыру, алфавиттік немесе логикалық рет, іздеу өрісін қосу.</p></div></article><article class="q" id="q34"><h3><span class="n">34</span>Фиттс заңын тексеретін скрипт алгоритмі</h3><div class="a"><p><strong>а) Шарттар кестесі.</strong> D = {128, 256, 512} px, W = {16, 32, 64} px → 3×3 = 9 шарт, әр шартта 15–20 қайталау, 10–12 қатысушы, шарттар рет кездейсоқ (рандомизация).</p>
-<p><strong>ә) ID есептеу және регрессия.</strong></p>
-<div class="tw"><table class="">
-<thead>
-<tr>
-<th>D</th>
-<th>W</th>
-<th>ID = log₂(D/W+1), бит</th>
-</tr>
-</thead>
+<h4>Азайту тәсілдері</h4>
+<ul>
+<li><strong>Топтау:</strong> формадағы өрістерді «Жеке деректер», «Жеткізу», «Төлем» деп бөлу.</li>
+<li><strong>Біртіндеп ашу:</strong> сирек керек баптауларды «Толығырақ» батырмасының артына жасыру.</li>
+<li><strong>Әдепкі мән:</strong> қала мен ел өздігінен анықталады.</li>
+<li><strong>Автотолтыру:</strong> мекенжай мен карта деректерін браузер өзі толтырады.</li>
+<li><strong>Бір экранда бір негізгі әрекет:</strong> аударым экранында тек сома, алушы және «Аудару» батырмасы.</li>
+<li><strong>Қадам индикаторы:</strong> «2/3-қадам» – адам қанша қалғанын біледі.</li>
+<li><strong>Таныс белгілер мен сөздер:</strong> адам жаңа нәрсені үйренуге күш жұмсамайды.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q5"><h3><span class="n">5</span>Фиттс заңы</h3>
+<p class="ask">Фиттс заңын (Fitts's Law) талдап, оның интерфейс элементтерінің өлшемі мен орналасуын жобалаудағы рөлін түсіндіріңіз. Заңның формуласын жазып, оның параметрлерінің пайдаланушының мақсатты элементке жету уақытына әсерін нақты интерфейс мысалында көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> батырма үлкен әрі жақын болған сайын оны тезірек басамыз. Кішкентай әрі алыс батырманы басу ұзақ.</p>
+<p><strong>Формула: MT = a + b · log₂(D/W + 1)</strong></p>
+<ul>
+<li><strong>MT</strong> – батырмаға жету уақыты (мс).</li>
+<li><strong>D</strong> – курсордан (саусақтан) батырмаға дейінгі қашықтық.</li>
+<li><strong>W</strong> – батырманың ені (өлшемі).</li>
+<li><strong>a, b</strong> – құрылғыға (тінтуір, сенсор) байланысты тұрақты сандар. Олар тәжірибеден табылады.</li>
+<li><strong>ID = log₂(D/W + 1)</strong> – «қиындық индексі», яғни батырманы басу қаншалықты қиын (бит).</li>
+</ul>
+<p><strong>Ереже:</strong> D өссе, уақыт өседі. W өссе, уақыт азаяды.</p>
+<h4>Интерфейстегі рөлі</h4>
+<ul>
+<li>Маңызды батырма («Төлеу», «Жіберу») үлкен болады.</li>
+<li>Жиі басылатын нәрсе жақын тұрады. Мысалы, тінтуірдің оң жақ мәзірі курсордың жанында ашылады.</li>
+<li>Экран шеттері мен бұрыштарын басу оңай: курсор одан әрі өтпейді, сондықтан ол «шексіз үлкен» нысан сияқты. Мысалы, Windows «Пуск» батырмасы бұрышта тұр.</li>
+<li>Телефонда батырма кемінде 44–48 px болуы керек.</li>
+</ul>
+<h4>Нақты мысал</h4>
+<p>a = 100 мс, b = 150 мс/бит, батырмаға дейін D = 240 px:</p>
+<ul>
+<li>W = 30 px болса: ID = log₂9 ≈ 3,17 → MT ≈ <strong>575 мс</strong></li>
+<li>W = 60 px болса: ID = log₂5 ≈ 2,32 → MT ≈ <strong>448 мс</strong></li>
+</ul>
+<p>Батырманы 2 есе үлкейттік, ал уақыт 127 мс-қа азайды. (Толық есеп 32-сұрақта.)</p>
+</div></article>
+
+<article class="q" id="q6"><h3><span class="n">6</span>Хик заңы</h3>
+<p class="ask">Хик заңы нені сипаттайды және қандай формуламен өрнектеледі?</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> нұсқа көп болған сайын адам ұзағырақ таңдайды. Бірақ уақыт баяу өседі: нұсқа саны екі есе көбейсе, уақыт екі есе емес, аз ғана артады.</p>
+<p><strong>Формула: T = b · log₂(n + 1)</strong> (кейде басына a қосылады: T = a + b·log₂(n + 1))</p>
+<ul>
+<li><strong>T</strong> – шешім қабылдау уақыты;</li>
+<li><strong>n</strong> – нұсқалар саны;</li>
+<li><strong>b</strong> – тәжірибеден алынатын тұрақты сан (мысалы, 150 мс);</li>
+<li><strong>+1</strong> – «ештеңе таңдамау» нұсқасы.</li>
+</ul>
+<p><strong>Мысал</strong> (b = 150 мс): 3 нұсқа → 300 мс; 7 нұсқа → 450 мс; 15 нұсқа → 600 мс.</p>
+<p><strong>Шарты:</strong> заң нұсқалар таныс әрі реттелген (мысалы, әліпби бойынша) болғанда дұрыс жұмыс істейді. Адам тізімді басынан аяғына дейін оқып іздесе, уақыт тура пропорционалды өседі.</p>
+<p><strong>Қолданылуы:</strong> мәзірді қысқарту, пункттерді топтау, ұсынылатын нұсқаны бөліп көрсету. Мысалы, тарифтер бетінде біреуінің үстінде «Танымал» деген белгі тұрады.</p>
+</div></article>
+
+<article class="q" id="q7"><h3><span class="n">7</span>Ментальды модель мен концептуалдық модель</h3>
+<p class="ask">Ақыл-ой (mental) моделі мен жүйенің концептуалдық моделі ұғымдарының айырмашылығын түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> концептуалдық модель – дизайнер жүйені қалай ойлап жасағаны. Ментальды модель – пайдаланушы жүйе қалай жұмыс істейді деп <em>ойлайтыны</em>. Екеуі сәйкес келсе, адам қателеспейді.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th></th><th>Ментальды модель</th><th>Концептуалдық модель</th></tr></thead>
 <tbody>
-<tr>
-<td>128</td>
-<td>64</td>
-<td>1,58</td>
-</tr>
-<tr>
-<td>128</td>
-<td>32</td>
-<td>2,32</td>
-</tr>
-<tr>
-<td>256</td>
-<td>64</td>
-<td>2,32</td>
-</tr>
-<tr>
-<td>128</td>
-<td>16</td>
-<td>3,17</td>
-</tr>
-<tr>
-<td>256</td>
-<td>32</td>
-<td>3,17</td>
-</tr>
-<tr>
-<td>512</td>
-<td>64</td>
-<td>3,17</td>
-</tr>
-<tr>
-<td>256</td>
-<td>16</td>
-<td>4,09</td>
-</tr>
-<tr>
-<td>512</td>
-<td>32</td>
-<td>4,09</td>
-</tr>
-<tr>
-<td>512</td>
-<td>16</td>
-<td>5,04</td>
-</tr>
-</tbody>
-</table></div>
-<p>Өңдеу тәртібі:</p>
+<tr><td>Кімдікі</td><td>Пайдаланушынікі</td><td>Дизайнер мен әзірлеушінікі</td></tr>
+<tr><td>Қайдан пайда болады</td><td>Тәжірибеден, бұрын қолданған ұқсас қосымшалардан</td><td>Талаптар мен жобадан</td></tr>
+<tr><td>Қандай</td><td>Толық емес, кейде қате</td><td>Нақты, ойластырылған</td></tr>
+</tbody></table></div>
+<p><strong>Байланысы (Норман):</strong> пайдаланушы дизайнермен сөйлеспейді, ол тек интерфейсті көреді. Мұны <em>жүйе бейнесі</em> (system image) дейді. Сондықтан интерфейс концептуалдық модельді анық көрсетуі керек.</p>
+<h4>Мысалдар</h4>
+<ul>
+<li><strong>Термостат:</strong> көп адам «температураны жоғары қойсам, бөлме тезірек жылиды» деп ойлайды (ментальды модель). Шын мәнінде термостат жылытуды тек қосады немесе өшіреді (концептуалдық модель), сондықтан жылдамдық өзгермейді.</li>
+<li><strong>Себет:</strong> компьютерде «Жою» басқанда файл бірден жоғалмайды, «Себетке» түседі. Себет белгісі екі модельді жақындатады: адам оны қайтаруға болатынын түсінеді.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q8"><h3><span class="n">8</span>Норманның 7 кезеңі: тауарды себетке қосу</h3>
+<p class="ask">Дональд Норманның әрекеттің жеті кезеңі моделін қолданып, пайдаланушының мобильді қосымшада тауарды себетке қосу әрекетін талдаңыз. Әр кезеңде пайдаланушы қандай мақсатқа ұмтылатынын және қандай қиындықтарға тап болуы мүмкін екенін түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> кез келген әрекет 7 кезеңнен өтеді: мақсат қою, жоспарлау және орындау («Қалай істеймін?»), содан кейін нәтижені көру және бағалау («Шықты ма?»). Әр кезеңде интерфейс көмектесуі немесе кедергі келтіруі мүмкін.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Кезең</th><th>Пайдаланушы не ойлайды / істейді</th><th>Қандай қиындық болуы мүмкін</th></tr></thead>
+<tbody>
+<tr><td>1. Мақсат</td><td>«Маған жаңа кроссовка керек»</td><td>–</td></tr>
+<tr><td>2. Жоспар (ниет)</td><td>«Оны себетке салайын»</td><td>«Себетке қосу» мен «Қазір сатып алу» айырмасы түсініксіз</td></tr>
+<tr><td>3. Әрекет тізбегі</td><td>«Өлшемін таңдап, батырманы басамын»</td><td>Өлшем таңдау міндетті екені көрінбейді</td></tr>
+<tr><td>4. Орындау</td><td>Батырманы басады</td><td>Батырма кішкентай немесе беттің төменінде жасырын</td></tr>
+<tr><td>5. Қабылдау</td><td>Экранға қарайды: бірдеңе өзгерді ме?</td><td>Ешқандай белгі көрінбейді</td></tr>
+<tr><td>6. Түсіндіру</td><td>«Тауар себетке түсті» деп түсінеді</td><td>Хабарлама тым тез жоғалып кетеді</td></tr>
+<tr><td>7. Салыстыру</td><td>«Мақсатыма жеттім бе? Өлшемі дұрыс па?»</td><td>Себетке өту қиын, тексеру ыңғайсыз</td></tr>
+</tbody></table></div>
+<p><strong>Түйін:</strong> 1-кезең – мақсат; 2–4 – <strong>орындау</strong> жағы; 5–7 – <strong>бағалау</strong> жағы.</p>
+<p><strong>Қалай жақсартамыз:</strong> үлкен «Себетке қосу» батырмасы; өлшем таңдалмаса, ескерту шығады; басқаннан кейін себет белгісіндегі сан бірге өседі және «Себетке қосылды · Себетке өту» хабарламасы көрінеді.</p>
+</div></article>
+</section>
+
+<!-- ============ 2-БӨЛІМ ============ -->
+<section class="part" id="b2"><h2><span>2-бөлім · 9–15</span>Теория</h2>
+
+<article class="q" id="q9"><h3><span class="n">9</span>Орындау алшақтығы және бағалау алшақтығы</h3>
+<p class="ask">Орындау алшақтығы (Gulf of Execution) мен бағалау алшақтығы (Gulf of Evaluation) ұғымдарын салыстырыңыз. Мобильді қосымша интерфейсінен әр алшақтыққа бір мысал келтіріп, оларды азайту жолдарын ұсыныңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> орындау алшақтығы – «Мұны <em>қалай</em> істеймін?» деген сұрақ. Бағалау алшақтығы – «<em>Не болды</em>? Шықты ма?» деген сұрақ. Жақсы интерфейсте екі сұраққа да жауап бірден көрінеді.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th></th><th>Орындау алшақтығы</th><th>Бағалау алшақтығы</th></tr></thead>
+<tbody>
+<tr><td>Пайдаланушының сұрағы</td><td>«Қалай істеймін? Қайда басамын?»</td><td>«Не болды? Сәтті ме?»</td></tr>
+<tr><td>Мәні</td><td>Адам не қалайтынын біледі, бірақ оны істейтін батырманы немесе жолды таба алмайды</td><td>Адам әрекет жасады, бірақ нәтижесі көрінбейді немесе түсініксіз</td></tr>
+<tr><td>Мобильді мысал</td><td>Профиль суретін ауыстыру үшін суретті ұзақ басу керек, бірақ бұл ешжерде жазылмаған</td><td>«Аудару» басылды, бірақ экран өзгермеді: ақша кетті ме, жоқ па?</td></tr>
+<tr><td>Азайту жолы</td><td>Көрінетін батырма, түсінікті жазу («Суретті өзгерту»), таныс белгілер, стандартты орналасу</td><td>Бірден кері байланыс: жүктеу белгісі, «Аударым сәтті өтті» экраны, түбіртек</td></tr>
+</tbody></table></div>
+</div></article>
+
+<article class="q" id="q10"><h3><span class="n">10</span>Гештальт принциптері</h3>
+<p class="ask">Гештальт-психологияның негізгі принциптерін (жақындық, ұқсастық, тұйықтық, үздіксіздік) атап, мысал келтіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> ми бөлек элементтерді өздігінен топқа біріктіріп көреді. Дизайнер осыны пайдаланып, нені бірге, нені бөлек көрсету керек екенін басқарады.</p>
+<ul>
+<li><strong>Жақындық:</strong> бір-біріне жақын тұрған элементтерді бір топ деп қабылдаймыз. <em>Мысал:</em> формада «Аты» деген жазу өз өрісіне жақын, көрші өрістен алысырақ тұрады.</li>
+<li><strong>Ұқсастық:</strong> түсі немесе пішіні бірдей элементтерді бір түрлі деп қабылдаймыз. <em>Мысал:</em> сайттағы барлық сілтемелер көк түсті және асты сызылған.</li>
+<li><strong>Тұйықтық:</strong> ми жетпей тұрған бөлікті өзі толтырады. <em>Мысал:</em> WWF логотипіндегі панда, толық емес жүктеу шеңбері.</li>
+<li><strong>Үздіксіздік:</strong> көз сызық бойымен жүреді. <em>Мысал:</em> «1 → 2 → 3» қадамдар жолағы; көлденең карусельде соңғы карточка жартылай көрінеді, демек әрі қарай тағы бар.</li>
+</ul>
+<p><strong>Қосымша принциптер:</strong> <em>ортақ аймақ</em> (бір карточка ішіндегі элементтер – бір топ) және <em>фигура мен фон</em> (модальды терезе күңгірт фонның үстінде тұрады).</p>
+</div></article>
+
+<article class="q" id="q11"><h3><span class="n">11</span>Ақпараттық архитектура (IA)</h3>
+<p class="ask">Ақпараттық архитектураның (Information Architecture) негізгі құрамдас бөліктерін талдаңыз. Интернет-дүкеннің ақпараттық архитектурасын жобалау кезінде ұйымдастыру, таңбалау, навигация және іздеу жүйелерінің өзара байланысын түсіндіріп, тиімді құрылым ұсыныңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> ақпараттық архитектура – сайттағы ақпаратты дұрыс «сөрелерге» жинау, оларға түсінікті ат беру және керегін тез табуға мүмкіндік беру. Дүкендегі тауарлардың орналасуы сияқты.</p>
+<h4>4 негізгі бөлік (Розенфельд, Морвилл)</h4>
 <ol>
-<li>Әр сынақта MT = t_клик − t_старт өлшенеді; қатені (нысаннан тыс клик) бөлек белгілеу.</li>
-<li>Қате сынақтар мен шығарындыларды (орташадан ±3s) алып тастау.</li>
-<li>Әр шарт үшін орташа MT табу.</li>
-<li>MT = a + b·ID сызықтық регрессиясы (ең кіші квадраттар әдісі): b = Σ(ID−ID̄)(MT−MT̄) / Σ(ID−ID̄)², a = MT̄ − b·ID̄.</li>
-<li>Сапаны R² бойынша бағалау (R² &gt; 0,9 – заң орындалады); өткізу қабілеті TP = ID / MT (бит/с).</li>
+<li><strong>Ұйымдастыру</strong> – ақпаратты қалай топтаймыз: санат, бренд, баға, кімге арналған (ерлер, әйелдер, балалар).</li>
+<li><strong>Таңбалау (атаулар)</strong> – топтарды қалай атаймыз: «Смартфондар», «Аксессуарлар». Пайдаланушының өз сөзімен.</li>
+<li><strong>Навигация</strong> – сайтта қалай жүреміз: басты мәзір, бүйір мәзір, нан үгінділері (Басты › Электроника › Смартфондар), сүзгілер.</li>
+<li><strong>Іздеу</strong> – керегін тікелей табу: іздеу жолағы, автотолтыру, қате жазылған сөзді түзету.</li>
 </ol>
-<p>Python-да: <code>numpy.polyfit(ID, MT, 1)</code> немесе <code>scipy.stats.linregress(ID, MT)</code>.</p>
-<p><strong>б) Журнал құрылымы (CSV):</strong></p>
-<p><code>participant_id, trial, D, W, ID, start_ms, end_ms, MT_ms, click_x, click_y, hit, device</code></p>
-<p>Мысал жол: <code>P03, 12, 256, 32, 3.17, 10234, 10812, 578, 640, 362, 1, mouse</code></p></div></article><article class="q" id="q35"><h3><span class="n">35</span>Action Cycle Mapping: «Анықтама тапсырыс беру» (университет порталы)</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Кезең</th>
-<th>Пайдаланушы әрекеті</th>
-<th>Интерфейс қолдауы</th>
-</tr>
-</thead>
+<h4>Өзара байланысы</h4>
+<p>Ұйымдастыру топтарды құрады → таңбалау оларға ат береді → сол атаулар навигацияда мәзір болып шығады → іздеу навигация арқылы табылмағанды табуға көмектеседі. Біреуі нашар болса, бәрі нашар жұмыс істейді. Мысалы, санаттар дұрыс бөлінген, бірақ атаулары түсініксіз болса, адам навигация арқылы ештеңе таппайды.</p>
+<h4>Интернет-дүкенге ұсынылатын құрылым</h4>
+<div class="calc">Басты бет
+ └ Санат (Электроника)
+    └ Ішкі санат (Смартфондар)
+       └ Тауарлар тізімі + сүзгілер (баға, бренд, рейтинг)
+          └ Тауар беті → Себет → Тапсырыс</div>
+<ul>
+<li>Жоғарғы деңгейде 5–9 санат.</li>
+<li>Әр бетте нан үгінділері: адам қай жерде тұрғанын біледі.</li>
+<li>Іздеу әр бетте тұрады, автотолтырумен.</li>
+<li>Бір тауар бірнеше санатта болуы мүмкін: «Кроссовкалар» әрі «Аяқ киім», әрі «Спорт» ішінде.</li>
+<li>Құрылымды тексеру: <em>card sorting</em> (адамдар карточкаларды өздері топтайды) және <em>tree testing</em> (адамдар мәзір ағашынан тауар іздейді).</li>
+</ul>
+</div></article>
+
+<article class="q" id="q12"><h3><span class="n">12</span>Persona және CJM</h3>
+<p class="ask">Persona және Customer Journey Map (CJM) ұғымдарын анықтап, олардың мақсатын түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> Persona «Біз кім үшін жасаймыз?» деген сұраққа жауап береді. CJM «Ол адам біздің қызметпен қандай жол жүреді және қай жерде қиналады?» деген сұраққа жауап береді.</p>
+<h4>Persona</h4>
+<p>Зерттеу (интервью, сауалнама) негізінде жасалған типтік пайдаланушының бейнесі. Адамның өзі ойдан шығарылған, бірақ оның қасиеттері нақты деректерден алынады.</p>
+<p><strong>Құрамы:</strong> аты, жасы, суреті, мақсаты, мәселелері, әдеттері, бір цитата.</p>
+<p><strong>Мақсаты:</strong> бүкіл команда бір адамды елестетеді және өзіне ұнайтынды емес, пайдаланушыға керегін жасайды.</p>
+<p><em>Мысал:</em> «Айгерім, 20 жаста, студент. Мақсаты – үзілісте тез тамақтану. Мәселесі – кезек ұзақ».</p>
+<h4>CJM (пайдаланушы саяхатының картасы)</h4>
+<p>Пайдаланушының қызметпен алғаш танысуынан соңына дейінгі жолы, кезеңдерге бөлінген. Әр кезеңде жазылады: не істейді, не ойлайды, не сезінеді, қандай қиындық бар, қалай жақсартуға болады.</p>
+<p><strong>Мақсаты:</strong> «ауыр нүктелерді» (pain points), яғни адам ренжитін немесе кетіп қалатын жерлерді табу.</p>
+<p><strong>Байланысы:</strong> алдымен Persona жасалады, содан кейін сол адамның жолы CJM-де сызылады. Толық мысал 36-сұрақта.</p>
+</div></article>
+
+<article class="q" id="q13"><h3><span class="n">13</span>Low-fi, Mid-fi, Hi-fi прототиптер</h3>
+<p class="ask">Low-fi, Mid-fi және Hi-fi прототиптерді салыстырыңыз. Мобильді қосымша жобасының әр кезеңінде осы прототип түрлерінің қайсысын қолдану тиімді екенін негіздеңіз және олардың артықшылықтары мен шектеулерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> прототип – дайын өнімге дейінгі макет. Low-fi – қағаздағы сызба. Mid-fi – сұр түсті цифрлық сызба. Hi-fi – шынайы өнімге ұқсайтын, басып көруге болатын макет.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Деңгей</th><th>Қандай болады</th><th>Артықшылығы</th><th>Шектеуі</th></tr></thead>
 <tbody>
-<tr>
-<td>1. Мақсат</td>
-<td>Оқу орнынан анықтама алу (әскери комиссариатқа)</td>
-<td>–</td>
-</tr>
-<tr>
-<td>2. Ниет</td>
-<td>Порталдан анықтама сұрау</td>
-<td>Басты бетте «Анықтамалар» бөлімі көрінеді</td>
-</tr>
-<tr>
-<td>3. Әрекет жоспары</td>
-<td>Кіру → «Анықтамалар» → түрін таңдау → мақсатын көрсету → жіберу</td>
-<td>Қадамдар индикаторы, түсінікті атаулар</td>
-</tr>
-<tr>
-<td>4. Орындау</td>
-<td>Форманы толтыру, «Жіберу» басу</td>
-<td>Автотолтыру (ФИО, топ), анық батырма</td>
-</tr>
-<tr>
-<td>5. Қабылдау</td>
-<td>Экрандағы хабарды көру</td>
-<td>«Өтінім қабылданды, № 1234» хабарламасы</td>
-</tr>
-<tr>
-<td>6. Интерпретация</td>
-<td>«Сұрау жіберілді, дайын болғанда хабарлайды» деп түсіну</td>
-<td>Мәртебе: «Өңделуде», болжамды мерзім</td>
-</tr>
-<tr>
-<td>7. Бағалау</td>
-<td>Анықтама дайын ба, мақсатқа жеттім бе</td>
-<td>PDF жүктеу / email-хабарлама, «Дайын» мәртебесі</td>
-</tr>
-</tbody>
-</table></div>
-<p>1–4 – орындау жағы (gulf of execution), 5–7 – бағалау жағы (gulf of evaluation).</p></div></article><article class="q" id="q36"><h3><span class="n">36</span>Мобильді қосымша: асхана (тапсырыс беру)</h3><div class="a"><p><strong>а) Интервьюге 5 ашық сұрақ:</strong></p>
+<tr><td>Low-fi</td><td>Қағаздағы сызба немесе қарапайым сұр блоктар</td><td>Өте тез әрі арзан, лақтырып тастауға аяйтын ештеңе жоқ</td><td>Түс, мәтін, анимация жоқ; басып көру мүмкін емес</td></tr>
+<tr><td>Mid-fi</td><td>Figma-дағы сұр wireframe: орналасу нақты, экрандар өзара байланысқан</td><td>Құрылым мен навигацияны тексеруге болады</td><td>Әлі «әдемі емес», нақты әсерді бермейді</td></tr>
+<tr><td>Hi-fi</td><td>Нақты түстер, шрифттер, суреттер, анимация; батырмалар басылады</td><td>Шынайы қосымшадай; әзірлеушіге беруге дайын</td><td>Қымбат, ұзақ жасалады, өзгерту қиын</td></tr>
+</tbody></table></div>
+<h4>Мобильді қосымша кезеңдері</h4>
+<ol>
+<li><strong>Идея және талаптар → Low-fi.</strong> Бір сағатта 10 түрлі нұсқа салып, ең жақсысын таңдаймыз.</li>
+<li><strong>Құрылым және навигация → Mid-fi.</strong> Қандай экран, қандай батырма, қайда апарады. Пайдаланушылармен алғашқы тест.</li>
+<li><strong>Визуал дизайн және соңғы тест → Hi-fi.</strong> Түс, анимация, нақты мәтін. Тапсырыс берушіге көрсету, әзірлеушіге беру.</li>
+</ol>
+<p><strong>Неге бірден Hi-fi жасамаймыз:</strong> оған көп уақыт кетеді, ал пайдаланушылар «әдемі, дайын» нәрсені сынаудан тартынады, сондықтан пайдалы пікір аз болады.</p>
+</div></article>
+
+<article class="q" id="q14"><h3><span class="n">14</span>WCAG 2.2: POUR принциптері және WAI-ARIA</h3>
+<p class="ask">WCAG 2.2 стандартының негізгі принциптерін (POUR) және WAI-ARIA белгілеудің мақсатын түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> WCAG – сайтты барлық адам, соның ішінде көзі, құлағы немесе қолы нашар адамдар да пайдалана алуы үшін жасалған халықаралық ережелер. Оның негізі – 4 принцип, қысқаша POUR.</p>
+<ul>
+<li><strong>P – Perceivable (қабылдауға болады):</strong> ақпаратты көзбен де, құлақпен де алуға болуы керек. <em>Мысал:</em> суретке alt мәтін, бейнеге субтитр, мәтін контрасты кемінде 4,5:1.</li>
+<li><strong>O – Operable (басқаруға болады):</strong> сайтты тінтуірсіз, тек пернетақтамен басқаруға болуы керек. <em>Мысал:</em> Tab арқылы барлық батырмаға жету, фокус көрініп тұрады, батырма кемінде 24×24 px, уақыт жеткілікті.</li>
+<li><strong>U – Understandable (түсінікті):</strong> мәтін қарапайым, сайт күтпеген нәрсе жасамайды, қате болса не дұрыс емес екені анық жазылады.</li>
+<li><strong>R – Robust (берік):</strong> код дұрыс жазылған, сондықтан экран оқу бағдарламалары да, әртүрлі браузерлер де оны дұрыс түсінеді.</li>
+</ul>
+<p><strong>Деңгейлері:</strong> A (ең төменгі), AA (әдетте осы талап етіледі), AAA (ең жоғары).</p>
+<h4>WAI-ARIA</h4>
+<p>HTML-ге қосылатын арнайы атрибуттар. Олар экран оқу бағдарламасына «бұл элемент не және қазір қандай күйде» деп айтып береді. Кәдімгі HTML жеткіліксіз болғанда қолданылады.</p>
+<ul>
+<li><code>role="dialog"</code> – «бұл диалог терезесі»;</li>
+<li><code>aria-label="Іздеу"</code> – тек иконкасы бар батырманың атауы;</li>
+<li><code>aria-expanded="true"</code> – «мәзір ашық тұр»;</li>
+<li><code>aria-live</code> – «бұл жер жаңарды, оқып бер».</li>
+</ul>
+<p><strong>Ереже:</strong> алдымен <code>&lt;button&gt;</code>, <code>&lt;nav&gt;</code> сияқты кәдімгі элементтерді қолдан. ARIA тек олар жетпегенде керек.</p>
+</div></article>
+
+<article class="q" id="q15"><h3><span class="n">15</span>Нильсеннің 10 эвристикасы</h3>
+<p class="ask">Якоб Нильсеннің 10 юзабилити эвристикасын атаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> эвристикалар – интерфейстің ыңғайлылығын тексеретін 10 жалпы ереже. Әрқайсысына бір мысал берілген.</p>
+<ol>
+<li><strong>Жүйе күйінің көрінуі</strong> – жүйе не болып жатқанын үнемі көрсетеді. <em>Жүктеу жолағы.</em></li>
+<li><strong>Жүйе мен нақты әлемнің сәйкестігі</strong> – пайдаланушының тілінде сөйлейді. <em>«Себет», «Папка».</em></li>
+<li><strong>Пайдаланушы бақылауы мен еркіндігі</strong> – қателескен адам артқа қайта алады. <em>«Болдырмау», «Артқа».</em></li>
+<li><strong>Біркелкілік және стандарттар</strong> – бір нәрсе барлық жерде бірдей көрінеді және бірдей аталады.</li>
+<li><strong>Қателердің алдын алу</strong> – қате жасауға мүмкіндік бермейді. <em>Күнді қолмен жазғызбай, күнтізбеден таңдату.</em></li>
+<li><strong>Еске түсірудің орнына тану</strong> – адам есінде ұстамайды, көріп таңдайды. <em>Соңғы іздеулер тізімі.</em></li>
+<li><strong>Икемділік және тиімділік</strong> – тәжірибелі адамға жылдам жол бар. <em>Ctrl+C, Ctrl+V.</em></li>
+<li><strong>Эстетикалық және минималистік дизайн</strong> – экранда артық ештеңе жоқ.</li>
+<li><strong>Қатені тануға, түсінуге және түзетуге көмек</strong> – «Қате!» емес, «Құпиясөз кемінде 8 таңбадан тұруы керек».</li>
+<li><strong>Анықтама және құжаттама</strong> – қажет болса, көмек оңай табылады. <em>FAQ, кеңестер.</em></li>
+</ol>
+</div></article>
+</section>
+
+<!-- ============ 3-БӨЛІМ ============ -->
+<section class="part" id="b3"><h2><span>3-бөлім · 16–23</span>Талдау сұрақтары</h2>
+
+<article class="q" id="q16"><h3><span class="n">16</span>MHP параметрлерінің жобалау шешімдеріне әсері</h3>
+<p class="ask">Model Human Processor параметрлері (цикл уақыттары, жады сыйымдылығы) интерфейс жобалау шешімдеріне қалай әсер ететінін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> MHP сандары дизайнерге екі сұраққа жауап береді: «Жүйе қаншалықты тез жауап беруі керек?» және «Бір экранға қанша нәрсе салуға болады?»</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Параметр</th><th>Нені білдіреді</th><th>Дизайндағы шешім</th></tr></thead>
+<tbody>
+<tr><td>Қабылдау циклі ≈ 100 мс</td><td>100 мс-тан тез нәрсені адам «лезде» деп сезінеді</td><td>Батырма басылғаны немесе hover 100 мс ішінде көрінуі керек</td></tr>
+<tr><td>Толық реакция ≈ 240 мс</td><td>Адам шамамен 0,25 с ішінде жауап береді</td><td>Анимация 200–300 мс; одан ұзақ болса, «баяу» сезіледі</td></tr>
+<tr><td>Нильсеннің уақыт шектері</td><td>0,1 с – лезде; 1 с – ой үзілмейді; 10 с – назар кетеді</td><td>1 с-тан ұзақ болса, спиннер; 10 с-тан ұзақ болса, пайызы бар жолақ пен «Тоқтату» батырмасы</td></tr>
+<tr><td>Жұмыс жады 7±2 (≈ 4 топ)</td><td>Адам бір мезетте аз нәрсені есте ұстайды</td><td>Мәзірде 5–7 пункт; деректерді бір экраннан екіншісіне адам өзі көшіріп жазбауы керек</td></tr>
+<tr><td>Ұзақ мерзімді жады</td><td>Таныс нәрсе тез табылады</td><td>Стандартты иконкалар мен әдеттегі орналасу</td></tr>
+</tbody></table></div>
+<p><strong>Мысал:</strong> «Тапсырыс беру» басылғаннан кейін 0,5 с бойы ештеңе өзгермесе, адам «басылмады» деп ойлап, тағы басады. Нәтижесінде екі тапсырыс кетеді. Сондықтан батырма бірден «Жіберілуде…» күйіне ауысып, қайта басылмауы керек.</p>
+</div></article>
+
+<article class="q" id="q17"><h3><span class="n">17</span>Фиттс және Хик заңдарының байланысы</h3>
+<p class="ask">Фиттс және Хик заңдарының өзара байланысын, қолдану шектеулерін талдап, олар интерфейс элементтерінің өлшемі мен орналасуына қалай әсер ететінін көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> Хик заңы – <em>не</em> басу керек екенін шешуге кететін уақыт. Фиттс заңы – таңдағанды басу үшін қолды <em>апаруға</em> кететін уақыт. Екеуі қосылып, толық уақытты береді.</p>
+<p><strong>T = T(Хик) + T(Фиттс) = b·log₂(n + 1) + a + b′·log₂(D/W + 1)</strong></p>
+<p><em>Мысал:</em> мәзірден пункт таңдағанда алдымен қай пункт керек екенін шешеміз (Хик), содан кейін курсорды соған апарамыз (Фиттс).</p>
+<h4>Шектеулері</h4>
+<ul>
+<li><strong>Фиттс:</strong> тек қарапайым түзу қозғалысқа жарайды. Ойлау мен көзбен іздеу уақытын есептемейді. Ішкі мәзірлерде курсор иіліп жүреді, сондықтан дәлдігі төмендейді.</li>
+<li><strong>Хик:</strong> нұсқалар таныс әрі реттелген болса ғана жұмыс істейді. Адам тізімді оқып іздесе, уақыт тура пропорционалды өседі. Бірінші рет көрген адамға дәл емес.</li>
+</ul>
+<h4>Өлшем мен орналасуға әсері</h4>
+<ul>
+<li><strong>Кең әрі таяз мәзір</strong> көбіне жақсы: бір деңгейде пункт көбірек (Хик бойынша сәл ұзағырақ), бірақ ішке қайта-қайта кірудің керегі жоқ (Фиттс бойынша қозғалыс аз).</li>
+<li>Жиі қолданылатын батырма үлкен әрі жақын (Фиттс), нұсқалар аз әрі топталған (Хик).</li>
+<li><strong>Дөңгелек (радиалды) мәзірде</strong> барлық пункт курсордан бірдей қашықтықта тұрады.</li>
+<li>Негізгі батырма түсімен бөлініп, үлкен болса, адам оны ойланбай танып (Хик азаяды), оңай басады (Фиттс азаяды).</li>
+</ul>
+</div></article>
+
+<article class="q" id="q18"><h3><span class="n">18</span>Алшақтықтар Норман циклінің қай кезеңінде туындайды</h3>
+<p class="ask">Орындау және бағалау алшақтықтары Норманның әрекет циклінің қай кезеңдерінде туындайтынын талдап, оларды қысқарту жолдарын негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> орындау алшақтығы циклдің бірінші жартысында (жоспарлау мен орындау), бағалау алшақтығы екінші жартысында (нәтижені көру мен түсіну) пайда болады.</p>
+<div class="calc">1 Мақсат → 2 Жоспар → 3 Әрекет тізбегі → 4 Орындау → [ЖҮЙЕ]
+                 └─── орындау алшақтығы ───┘
+[ЖҮЙЕ] → 5 Қабылдау → 6 Түсіндіру → 7 Салыстыру
+         └──── бағалау алшақтығы ────┘</div>
+<h4>Орындау алшақтығы: 2, 3, 4-кезеңдер</h4>
+<p><strong>Себебі:</strong> қай жерді басу керек екені көрінбейді, атаулар түсініксіз.</p>
+<ul>
+<li><strong>Аффорданс және сигнификатор:</strong> батырма батырмаға ұқсайды, жанында түсінікті жазуы бар.</li>
+<li><strong>Табиғи сәйкестік (mapping):</strong> дыбыс жолағын оңға жылжытсаң, дыбыс қатаяды.</li>
+<li><strong>Шектеулер:</strong> қате әрекетке жол бермеу. Мысалы, форма толмай тұрғанда батырма сұр болады.</li>
+<li><strong>Стандарттар:</strong> таныс орналасу.</li>
+</ul>
+<h4>Бағалау алшақтығы: 5, 6, 7-кезеңдер</h4>
+<p><strong>Себебі:</strong> жүйе нәтижені көрсетпейді немесе түсініксіз көрсетеді.</p>
+<ul>
+<li><strong>Бірден кері байланыс</strong> (≤ 0,1 с).</li>
+<li><strong>Күй индикаторы:</strong> «Сақталды», «Жүктелуде 60%».</li>
+<li><strong>Түсінікті хабар:</strong> «Қате 0x80» емес, «Интернет жоқ, қайта көріңіз».</li>
+<li><strong>Алдын ала көрсету (preview):</strong> сақтамас бұрын нәтиженің қандай болатынын көрсету.</li>
+</ul>
+<p><strong>Негіздеме:</strong> екі алшақтық та кішкентай болса, адам «ойладым → істедім → көрдім» циклін тез әрі қатесіз өтеді.</p>
+</div></article>
+
+<article class="q" id="q19"><h3><span class="n">19</span>Көрнекі иерархия, гештальт және навигация (IA контекстінде)</h3>
+<p class="ask">Көрнекі иерархия, гештальт принциптері және навигациялық паттерндер арасындағы байланысты ақпараттық архитектура контексінде негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> ақпараттық архитектура «не қайда тұрады» дегенді анықтайды. Көрнекі иерархия мен гештальт «оны көзбен қалай көреміз» дегенге жауап береді. Навигация «бір жерден екіншісіне қалай барамыз» дегенді шешеді. Үшеуі бір құрылымды үш жағынан көрсетеді.</p>
+<ul>
+<li><strong>IA</strong> бетте қандай бөлімдер болатынын және олардың ретін анықтайды. Мысалы: «Санаттар», «Жаңа тауарлар», «Жеңілдіктер».</li>
+<li><strong>Көрнекі иерархия:</strong> ең маңыздысы ең үлкен, ең жарқын және ең жоғарыда тұрады. Тақырып ішкі тақырыптан, ол мәтіннен үлкен; негізгі батырма қосымша батырмадан көзге көбірек түседі. Осылайша IA-дағы маңыздылық деңгейі көзге көрінеді.</li>
+<li><strong>Гештальт</strong> IA-дағы топтарды көрінетін етеді: бір санаттың сілтемелері жақын тұрады (жақындық), бірдей стильде жазылады (ұқсастық), бір карточканың ішінде орналасады (ортақ аймақ).</li>
+<li><strong>Навигация паттерндері</strong> IA құрылымын жүруге болатын жолға айналдырады: жоғарғы мәзір (1-деңгей), бүйір мәзір (2-деңгей), нан үгінділері (қай жерде тұрмын), табтар, мобильдіде төменгі мәзір.</li>
+</ul>
+<p><strong>Мысал:</strong> киім дүкенінде «Ерлерге / Әйелдерге / Балаларға» бөлімдері бар (IA). Олар жоғарғы мәзірде қатар тұр (навигация). Ашық тұрған бөлімнің асты сызылған (көрнекі иерархия). Әр бөлімнің ішкі пункттері бір бағанда жиналған (гештальт).</p>
+<p><strong>Біреуі бұзылса:</strong> IA дұрыс болса да, бәрі бірдей өлшемде және аралықсыз тұрса, адам құрылымды көрмейді.</p>
+</div></article>
+
+<article class="q" id="q20"><h3><span class="n">20</span>Пайдаланушыны зерттеу және талаптар инженериясы</h3>
+<p class="ask">Пайдаланушыны зерттеу нәтижелерінің (интервью, Persona, CJM) талаптар инженериясымен байланысын түсіндіріп, олардың жоба сапасына әсерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> пайдаланушыны зерттеу «Адамдарға не керек?» деген сұраққа жауап береді. Талаптар инженериясы «Жүйе соны қалай орындайды?» дегенді анықтайды. Зерттеу нәтижелері талаптарға айналады.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Зерттеу нәтижесі</th><th>Талапқа қалай айналады</th><th>Мысал</th></tr></thead>
+<tbody>
+<tr><td>Интервью</td><td>Нақты мәселелер мен тілектер функционалдық талаптарға және user story-ға айналады</td><td>«Студент ретінде мен кезексіз тамақ алу үшін алдын ала тапсырыс бергім келеді»</td></tr>
+<tr><td>Persona</td><td>Кім үшін не маңызды екенін көрсетеді: талаптардың басымдығы және функционалдық емес талаптар (құрылғы, жылдамдық)</td><td>Айгерім үнемі телефонмен жүреді, сондықтан алдымен мобильді нұсқа жасалады</td></tr>
+<tr><td>CJM</td><td>Ауыр нүктелерден жаңа талаптар мен жақсартулар шығады</td><td>«Күткенде уақыт белгісіз» болғандықтан push-хабарлама талабы қосылады</td></tr>
+</tbody></table></div>
+<h4>Жоба сапасына әсері</h4>
+<ul>
+<li>Керексіз функциялар жасалмайды, сондықтан уақыт пен ақша үнемделеді.</li>
+<li>Қате ерте табылады. Жобалау кезінде түзету бағдарлама жазылғаннан кейін түзетуден әлдеқайда арзан.</li>
+<li>Қабылдау критерийлері анық болады. Мысалы: «Тапсырыс 3 басудан аспауы керек».</li>
+<li>Пайдаланушылар өнімді жақсы қабылдайды.</li>
+</ul>
+<p>Зерттеусіз талаптар «бізге солай көрінеді» деген негізде жазылады, сондықтан өнім ешкімге керек болмай шығуы мүмкін.</p>
+</div></article>
+
+<article class="q" id="q21"><h3><span class="n">21</span>Low-fi, Mid-fi, Hi-fi: артықшылықтары мен кезеңдері</h3>
+<p class="ask">Low-fi, Mid-fi және Hi-Fi прототиптеудің артықшылықтары мен кемшіліктерін салыстырып, әр деңгей жобаның қай кезеңінде орынды екенін негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> прототиптің дәлдігі жобамен бірге өседі. Басында ол арзан әрі тез жасалады (Low-fi), соңында нақты әрі толық болады (Hi-fi).</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Деңгей</th><th>Артықшылығы</th><th>Кемшілігі</th><th>Қай кезеңде</th></tr></thead>
+<tbody>
+<tr><td>Low-fi</td><td>Бірнеше минутта жасалады, ақысыз, көп идеяны салыстыруға болады, адамдар оны еркін сынайды</td><td>Түс, мәтін, интерактив жоқ; адам көп нәрсені елестетуі керек</td><td>Идея табу, талаптар жинау, ми шабуылы</td></tr>
+<tr><td>Mid-fi</td><td>Құрылым, навигация және контенттің орны нақты; Figma-да басып көруге болады</td><td>Визуал дизайн жоқ, эмоцияны тексермейді</td><td>Ақпараттық архитектура, алғашқы юзабилити-тест</td></tr>
+<tr><td>Hi-fi</td><td>Шынайы өнімге ұқсайды; әзірлеушіге нақты тапсырма; түс пен анимацияны тексеруге болады</td><td>Қымбат, ұзақ жасалады, өзгерту қиын; адамдар ұсақ-түйекке (түске) көп назар аударады</td><td>Соңғы тест, тапсырыс берушіге көрсету, әзірлеуге беру</td></tr>
+</tbody></table></div>
+<p><strong>Негізгі ереже:</strong> шешім әлі өзгеруі мүмкін болса, дәлдігі төмен прототип жасаймыз. Шешімдер бекіген сайын дәлдікті арттырамыз. Бұл 13-сұрақпен байланысты.</p>
+</div></article>
+
+<article class="q" id="q22"><h3><span class="n">22</span>Atomic Design, дизайн-жүйе және UI-kit</h3>
+<p class="ask">Атомдық дизайн (Atomic Design), дизайн-жүйе және UI-kit (Material UI, Ant Design, Tailwind) арасындағы байланысты, олардың интерфейс біртұтастығына әсерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> Atomic Design – интерфейсті кішкентай бөлшектерден құрастыру әдісі. Дизайн-жүйе – сол бөлшектер мен оларды қолдану ережелерінің толық жинағы. UI-kit – сол бөлшектердің кодтағы дайын жиынтығы. Үшеуі бірге интерфейсті біркелкі етеді.</p>
+<h4>Atomic Design (Brad Frost): химиядағыдай 5 деңгей</h4>
+<ul>
+<li><strong>Атом:</strong> батырма, енгізу өрісі, түс, иконка.</li>
+<li><strong>Молекула:</strong> іздеу жолағы = өріс + батырма.</li>
+<li><strong>Организм:</strong> сайттың басы (header) = логотип + мәзір + іздеу.</li>
+<li><strong>Шаблон:</strong> беттің мазмұнсыз қаңқасы.</li>
+<li><strong>Бет:</strong> нақты мазмұнмен толтырылған шаблон.</li>
+</ul>
+<h4>Дизайн-жүйе</h4>
+<p>Өнімнің «бір шындық көзі»: түстер, шрифттер және аралықтар (токендер), компоненттер, оларды қашан және қалай қолдану ережелері, құжаттама. Мысалы, Google-дың Material Design жүйесі.</p>
+<h4>UI-kit (кітапхана)</h4>
+<ul>
+<li><strong>Material UI</strong> – Material Design негізіндегі дайын React-компоненттер.</li>
+<li><strong>Ant Design</strong> – әкімшілік панельдер мен корпоративтік жүйелерге арналған дайын компоненттер.</li>
+<li><strong>Tailwind</strong> – дайын компонент емес, кішкентай CSS-класстар жиынтығы. Компоненттерді өзің құрастырасың, бірақ бәрі бір масштабта болады.</li>
+</ul>
+<p><strong>Байланысы:</strong> Atomic Design – қалай ойлау керек (әдіс) → дизайн-жүйе – не бар және оны қалай қолданамыз (ережелер) → UI-kit – кодтағы дайын іске асыру (құрал).</p>
+<h4>Біртұтастыққа әсері</h4>
+<ul>
+<li>Батырма бір рет жасалады да, барлық бетте бірдей көрінеді.</li>
+<li>Түсті бір жерде өзгертсең, барлық жерде өзгереді.</li>
+<li>Жаңа экранды дайын бөлшектерден тез құрастыруға болады.</li>
+<li>Қолжетімділік мәселесі бір жерде, бір рет шешіледі.</li>
+<li>Нильсеннің 4-эвристикасы (біркелкілік) өздігінен орындалады.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q23"><h3><span class="n">23</span>Қолжетімділік (a11y) және инклюзивті дизайн</h3>
+<p class="ask">Қолжетімділік (a11y) пен инклюзивті дизайн арасындағы байланысты, WCAG 2.2 талаптарының көру, есту және қозғалыс мүмкіндіктері шектеулі пайдаланушыларға әсерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> қолжетімділік (a11y) – мүмкіндігі шектеулі адамдар да өнімді пайдалана алуы. Инклюзивті дизайн – барлық адамды басынан бастап ескеру. a11y инклюзивті дизайнның маңызды бөлігі.</p>
+<p><em>a11y</em> – «accessibility» сөзінің қысқартуы: a, ортада 11 әріп, соңында y.</p>
+<h4>Айырмашылығы мен байланысы</h4>
+<ul>
+<li><strong>a11y</strong> – нақты стандарттарға (WCAG) сәйкестік: контраст, alt, пернетақта. Нәтижесін өлшеуге болады.</li>
+<li><strong>Инклюзивті дизайн</strong> – кеңірек ойлау. Ол адамның жасын, тілін, сауаттылығын және уақытша шектеулерін де ескереді: қолы сынған, экранға күн түсіп тұр, қолында бала бар, көше шулы.</li>
+<li>Инклюзивті ойлау – мақсат, a11y – оған жетудің өлшенетін құралы. Бір топқа жасалған жақсарту бәріне пайдалы: субтитрді шулы көлікте бәрі қолданады.</li>
+</ul>
+<h4>WCAG 2.2 талаптарының әсері</h4>
+<div class="tw"><table class="stack">
+<thead><tr><th>Шектеу</th><th>WCAG талаптары</th><th>Адамға не береді</th></tr></thead>
+<tbody>
+<tr><td>Көру (соқыр, нашар көретін, түсті ажыратпайтын)</td><td>Alt мәтін, контраст ≥ 4,5:1, 200% үлкейту, ақпаратты тек түспен бермеу</td><td>Экран оқу бағдарламасы (NVDA, VoiceOver) суретті сипаттап оқиды; нашар көретін адам мәтінді үлкейтеді</td></tr>
+<tr><td>Есту</td><td>Бейнеге субтитр, аудиоға мәтін, дыбыс сигналын көрнекі белгімен қайталау</td><td>Лекцияны субтитрмен оқиды</td></tr>
+<tr><td>Қозғалыс (қолы дірілдейді, тінтуірді қолдана алмайды)</td><td>Толық пернетақта басқаруы, көрінетін фокус, батырма ≥ 24×24 px (2.5.8, 2.2-де жаңа), сүйреуге балама әрекет (2.5.7, жаңа), уақытты ұзарту</td><td>Tab арқылы жүреді, кішкентай батырманы қателеспей басады</td></tr>
+<tr><td>Когнитивтік (2.2 жаңалықтары)</td><td>Деректерді қайта енгізуді талап етпеу (3.3.7), құпиясөзді қоюға рұқсат (3.3.8), анықтама тұрақты жерде (3.2.6)</td><td>Ұмытшақ немесе шаршаған адам оңай өтеді</td></tr>
+</tbody></table></div>
+</div></article>
+</section>
+
+<!-- ============ 4-БӨЛІМ ============ -->
+<section class="part" id="b4"><h2><span>4-бөлім · 24–30</span>Талдау сұрақтары</h2>
+
+<article class="q" id="q24"><h3><span class="n">24</span>MVC, MVP, MVVM және Flux/Redux</h3>
+<p class="ask">MVC, MVP, MVVM паттерндерін және Flux/Redux бір бағытты дерек ағынын салыстырып, қай жағдайда қайсысын таңдау қолайлы екенін негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> төртеуі де бағдарламаны «деректер», «көрініс» және «логика» деп бөлу тәсілдері. Айырмашылығы – бөліктердің өзара қалай байланысатынында және деректердің қай бағытта ағатынында.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Паттерн</th><th>Қалай жұмыс істейді</th><th>Қашан таңдаймыз</th></tr></thead>
+<tbody>
+<tr><td>MVC (Model–View–Controller)</td><td>Controller пайдаланушы әрекетін қабылдап, Model-ді өзгертеді. View Model-ден деректі алып көрсетеді</td><td>Серверлік веб-сайттар: Django, Laravel, Rails</td></tr>
+<tr><td>MVP (Model–View–Presenter)</td><td>View тек көрсетеді, өз логикасы жоқ. Бүкіл логика View мен Model арасындағы делдал Presenter-де</td><td>Ескі Android, WinForms; логиканы оңай тестілеу керек болса</td></tr>
+<tr><td>MVVM (Model–View–ViewModel)</td><td>View мен ViewModel өзара байланған (data binding): біреуі өзгерсе, екіншісі өздігінен өзгереді</td><td>Vue, Angular, WPF, SwiftUI; формалары көп интерфейс</td></tr>
+<tr><td>Flux/Redux</td><td>Деректер тек бір бағытта ағады: Action (не болды) → Reducer (күйді өзгертеді) → Store (бір ортақ күй) → View (көрсетеді) → жаңа Action</td><td>Үлкен React-қосымша, көп компонент бір деректі қолданады</td></tr>
+</tbody></table></div>
+<p><strong>Бір бағытты ағынның пайдасы:</strong> MVC мен MVVM-де өзгеріс бірнеше жақтан келуі мүмкін, сондықтан қатенің қайдан шыққанын табу қиын. Redux-та күйді тек бір жол өзгертеді, сондықтан не болғанын қадам-қадаммен көруге болады. Кемшілігі – қосымша код көп жазылады.</p>
+<h4>Таңдау ережесі</h4>
+<ul>
+<li>Шағын сайт, беттерді сервер жасайды → <strong>MVC</strong>.</li>
+<li>Логиканы тестілеу маңызды → <strong>MVP</strong>.</li>
+<li>Фреймворк байланыстыруды қолдайды, формалар көп → <strong>MVVM</strong>.</li>
+<li>Үлкен SPA, ортақ күй көп → <strong>Redux</strong> (немесе Zustand сияқты жеңілірек кітапхана).</li>
+</ul>
+</div></article>
+
+<article class="q" id="q25"><h3><span class="n">25</span>Физикалық UI мен экрандық интерфейс</h3>
+<p class="ask">Физикалық UI мен экрандық интерфейстің айырмашылығын, микроконтроллерлік жүйелердегі шектеулердің (төмен ажыратымдылықты дисплей, батырмалар, энкодер) жобалау шешімдеріне әсерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> физикалық UI – қолмен ұстайтын батырмалар мен тұтқалар. Экрандық UI – экрандағы суреттер мен сенсорлық батырмалар. Микроконтроллерде экран кішкентай, батырма мен жады аз, сондықтан дизайн өте қарапайым болуы керек.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th></th><th>Физикалық UI</th><th>Экрандық UI</th></tr></thead>
+<tbody>
+<tr><td>Мысал</td><td>Батырма, энкодер (бұралатын тұтқа), тумблер, LED шам</td><td>Смартфон, сайт, сенсорлы экран</td></tr>
+<tr><td>Сезу</td><td>Қолмен сезіледі, қарамай-ақ басқаруға болады</td><td>Міндетті түрде экранға қарау керек</td></tr>
+<tr><td>Икемділік</td><td>Өзгермейді: батырма қай жерде болса, сол жерде тұрады</td><td>Бағдарлама арқылы кез келген уақытта өзгереді</td></tr>
+<tr><td>Ақпарат көлемі</td><td>Аз</td><td>Көп</td></tr>
+</tbody></table></div>
+<h4>Микроконтроллер шектеулері және шешімдер</h4>
+<ul>
+<li><strong>Кішкентай экран</strong> (мысалы, OLED 128×64 пиксель) → қысқа сөздер, бір экранда 3–5 жол, қарапайым иконкалар, бір экранда бір тапсырма.</li>
+<li><strong>Батырма аз немесе тек бір энкодер</strong> → мәзір тізім түрінде болады: бұру – жылжу, қысқа басу – таңдау, ұзақ басу – артқа қайту.</li>
+<li><strong>Жады мен процессор әлсіз</strong> → күрделі анимация жоқ, экранның тек өзгерген бөлігі қайта сызылады.</li>
+<li><strong>Батырма «дірілдейді»</strong>, яғни бір басқанда бірнеше сигнал береді → бағдарламалық сүзгі (debounce) 5–50 мс.</li>
+<li><strong>Кері байланыс аз</strong> → LED, зуммердің дыбысы, таңдалған жолды инверсиямен (ақ фонда қара мәтін) көрсету.</li>
+<li><strong>Батарея</strong> → экранды сөндіру, ұйқы режимі.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q26"><h3><span class="n">26</span>CLI, API, киоск және автомобильдік интерфейстер</h3>
+<p class="ask">CLI, API, киоск және автомобильдік интерфейстерді пайдаланушы түрі мен қолдану контексі бойынша салыстырыңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> интерфейс оны кім және қандай жағдайда қолданатынына қарай жасалады. CLI мен API тәжірибелі адамдарға арналған, басты талап – жылдамдық пен дәлдік. Киоск кез келген адамға арналған, басты талап – қарапайымдылық. Көліктегі интерфейстің басты талабы – қауіпсіздік.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Интерфейс</th><th>Кім қолданады</th><th>Қай жерде, қалай</th><th>Ең маңыздысы</th></tr></thead>
+<tbody>
+<tr><td>CLI (командалық жол)</td><td>Бағдарламашы, жүйе әкімшісі</td><td>Терминалда, пернетақтамен; скриптпен автоматтандырады</td><td>Жылдамдық, <code>--help</code>, нақты қате хабарлары, скриптке ыңғайлы нәтиже</td></tr>
+<tr><td>API</td><td>Бағдарламалар және оларды жазатын бағдарламашы</td><td>Бір жүйе екіншісімен «сөйлеседі»</td><td>Жақсы құжаттама, біркелкі атаулар, нұсқалар (v1, v2), түсінікті қате кодтары (400, 404)</td></tr>
+<tr><td>Киоск (банкомат, төлем терминалы, өзі тапсырыс беретін экран)</td><td>Кез келген адам, көбіне бірінші рет</td><td>Қоғамдық орын, тұрып, асығыс, артында кезек</td><td>Өте қарапайым, үлкен батырмалар, нұсқаулықсыз түсінікті, біраз уақыттан соң бастапқы экранға қайту</td></tr>
+<tr><td>Автомобильдік</td><td>Жүргізуші</td><td>Көлік жүріп келе жатыр, назар жолда</td><td>Экранға бір қарау 2 секундтан аспайды, дауыспен басқару, физикалық батырмалар, жүріс кезінде күрделі функциялар өшеді</td></tr>
+</tbody></table></div>
+</div></article>
+
+<article class="q" id="q27"><h3><span class="n">27</span>Эвристикалық бағалау, Cognitive Walkthrough, зертханалық тестілеу</h3>
+<p class="ask">Эвристикалық бағалау, Cognitive Walkthrough және зертханалық юзабилити-тестілеу әдістерін салыстырып, оларды таңдау критерийлерін негіздеңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> эвристикалық бағалауда сарапшылар интерфейсті ережелер бойынша тексереді. Cognitive Walkthrough-та сарапшылар «жаңа пайдаланушы» рөлінде тапсырманы қадамдап өтеді. Зертханалық тестте нақты пайдаланушылар тапсырма орындайды, ал біз бақылаймыз.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th></th><th>Эвристикалық бағалау</th><th>Cognitive Walkthrough</th><th>Зертханалық тест</th></tr></thead>
+<tbody>
+<tr><td>Кім өткізеді</td><td>3–5 сарапшы</td><td>1–3 сарапшы</td><td>5–8 нақты пайдаланушы және жүргізуші</td></tr>
+<tr><td>Қалай</td><td>Интерфейсті Нильсеннің 10 ережесі бойынша қарап шығады</td><td>Әр қадамда 4 сұрақ қояды: адам не істеу керек екенін біле ме? Батырманы көре ме? Оның керек екенін түсіне ме? Нәтижені түсіне ме?</td><td>Адам тапсырманы орындап, ойын дауыстап айтады; біз уақыт пен қателерді жазамыз</td></tr>
+<tr><td>Не табады</td><td>Жалпы юзабилити мәселелері</td><td>Жаңа адамның үйренуіндегі қиындықтар</td><td>Шынайы мінез-құлық және сандар (уақыт, сәттілік)</td></tr>
+<tr><td>Құны</td><td>Арзан, 1–2 күн</td><td>Арзан</td><td>Қымбат әрі ұзақ</td></tr>
+<tr><td>Қашан</td><td>Ерте кезең, кез келген прототип</td><td>Алғаш қолданылатын жүйе (киоск, тіркелу)</td><td>Hi-fi прототип, шығарар алдында</td></tr>
+</tbody></table></div>
+<h4>Таңдау критерийлері</h4>
+<ul>
+<li><strong>Жоба кезеңі:</strong> басында эвристика, соңында пайдаланушылармен тест.</li>
+<li><strong>Бюджет пен уақыт:</strong> аз болса, эвристика немесе walkthrough.</li>
+<li><strong>Пайдаланушыларды табу мүмкіндігі:</strong> табу қиын болса, сарапшылық әдістер.</li>
+<li><strong>Мақсат:</strong> «Үйрену оңай ма?» деген сұраққа walkthrough, жалпы сапаға эвристика, нақты сандарға зертханалық тест.</li>
+</ul>
+<p><strong>Ең тиімді жол:</strong> алдымен эвристикамен айқын қателерді арзан түзетеміз, содан кейін пайдаланушылармен тестілейміз.</p>
+</div></article>
+
+<article class="q" id="q28"><h3><span class="n">28</span>Task Success Rate, Time on Task, Error Rate және SUS/UMUX</h3>
+<p class="ask">Task Success Rate, Time on Task, Error Rate метрикалары мен SUS/UMUX сауалнамалары бір-бірін қалай толықтыратынын талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> метрикалар адамның <em>не істегенін</em> көрсетеді, ал сауалнамалар оның <em>не сезінгенін</em> көрсетеді. Екеуі біріккенде ғана толық сурет шығады.</p>
+<ul>
+<li><strong>Task Success Rate</strong> – тапсырманы сәтті орындағандар үлесі: сәтті / барлығы × 100%. Жүйе өз міндетін атқара ма (тиімділік).</li>
+<li><strong>Time on Task</strong> – тапсырмаға кеткен уақыт. Қаншалықты тез (өнімділік).</li>
+<li><strong>Error Rate</strong> – қателер саны. Адам қаншалықты жиі адасады.</li>
+<li><strong>SUS</strong> – 10 сұрақ, нәтижесі 0–100 балл, орташасы ≈ 68. <strong>UMUX</strong> – 4 сұрақ, <strong>UMUX-Lite</strong> – 2 сұрақ. Пайдаланушыға ұнады ма, оңай болды ма (қанағаттану).</li>
+</ul>
+<p><strong>Қалай толықтырады:</strong> ISO 9241-11 стандарты бойынша юзабилити = тиімділік + өнімділік + қанағаттану. Үшеуін де өлшеу керек.</p>
+<h4>Мысалдар</h4>
+<ul>
+<li>Сәттілік 95%, бірақ SUS = 45. Адамдар тапсырманы орындады, бірақ қиналып, ашуланды. Келесі жолы басқа қосымшаны таңдауы мүмкін.</li>
+<li>SUS = 80, бірақ сәттілік 60%. Адамдарға ұнайды, бірақ көбі қателескенін байқамайды. Бұл қауіпті жағдай.</li>
+<li>Уақыт ұзақ әрі қате көп. Мәселе қай қадамда екенін тауып, сол жерді түзетеміз.</li>
+</ul>
+<p>Сандар мәселенің <em>қайда</em> екенін көрсетеді, ал сауалнама оның адам үшін <em>қаншалықты маңызды</em> екенін көрсетеді.</p>
+</div></article>
+
+<article class="q" id="q29"><h3><span class="n">29</span>Heatmap, сессия журналы, ұстап қалу, A/B тест</h3>
+<p class="ask">Heatmap, сессия журналы, ұстап қалу және тарту метрикалары мен A/B тестілеу нәтижелері бір-бірін қалай толықтыратынын түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> heatmap пен сессия жазбалары адамдардың <em>не істейтінін және қай жерде қиналатынын</em> көрсетеді. Ұстап қалу мен тарту олардың <em>қайта оралатынын</em> көрсетеді. A/B тест <em>қай нұсқаның шынымен жақсы</em> екенін дәлелдейді.</p>
+<ul>
+<li><strong>Heatmap (жылу картасы)</strong> – беттің қай жерін көп басатынын және бетті қай жерге дейін айналдыратынын көрсетеді. Қызыл – көп, көк – аз.</li>
+<li><strong>Сессия журналы (жазбасы)</strong> – нақты бір адамның экранда не істегенінің жазбасы: қай жерде тоқтады, не басты, қай жерден кетіп қалды. «Неге?» деген сұраққа жауап береді.</li>
+<li><strong>Ұстап қалу (retention)</strong> – пайдаланушылардың қанша пайызы 1, 7, 30 күннен кейін қайта келеді.</li>
+<li><strong>Тарту (engagement)</strong> – адамдар қаншалықты белсенді қолданады: сессия ұзақтығы, күнделікті пайдаланушылар саны (DAU).</li>
+<li><strong>A/B тест</strong> – пайдаланушылардың жартысы A нұсқасын, қалған жартысы B нұсқасын көреді. Қайсысы жақсы нәтиже берсе, сол жеңеді.</li>
+</ul>
+<h4>Бірге қалай жұмыс істейді (мысал)</h4>
+<ol>
+<li><strong>Heatmap:</strong> «Сатып алу» батырмасын ешкім баспайды.</li>
+<li><strong>Сессия жазбалары:</strong> адамдар батырманы көрмейді, себебі ол беттің ең төменінде.</li>
+<li><strong>Гипотеза:</strong> батырманы жоғарыға шығарсақ, тапсырыс көбейеді.</li>
+<li><strong>A/B тест:</strong> батырмасы жоғарыда тұрған B нұсқасының конверсиясы шынымен жоғары екенін дәлелдейміз.</li>
+<li><strong>Retention мен engagement:</strong> өзгеріс ұзақ мерзімде де пайдалы ма, адамдар қайта келе ме, соны бақылаймыз.</li>
+</ol>
+<p><strong>Неге бәрі керек:</strong> A/B тест қай нұсқа жақсы екенін көрсетеді, бірақ себебін түсіндірмейді. Heatmap пен жазбалар себебін көрсетеді, бірақ ештеңені дәлелдемейді. Retention қысқа мерзімдегі жетістіктің кейін зиянға айналмағанын тексереді.</p>
+</div></article>
+
+<article class="q" id="q30"><h3><span class="n">30</span>VUI, NUI, жест, Spatial Computing, нейроинтерфейстер</h3>
+<p class="ask">VUI, NUI, жест арқылы басқару, Spatial Computing және нейрокомпьютерлік интерфейстердің классикалық графикалық интерфейспен салыстырғанда туғызатын жаңа когнитивтік және эргономикалық мәселелерін талдаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> классикалық экранда (GUI) барлық мүмкіндік көзге көрініп тұрады және тінтуір дәл жұмыс істейді. Жаңа интерфейстерде батырмалар жоқ, сондықтан адам не істеуге болатынын есте сақтауы керек, ал денесі тезірек шаршайды.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Интерфейс</th><th>Когнитивтік мәселелер (ой, жады)</th><th>Эргономикалық мәселелер (дене, орта)</th></tr></thead>
+<tbody>
+<tr><td>VUI – дауыс (Siri, Алиса)</td><td>Не айтуға болатыны көрінбейді; естіген ұзын тізімді есте сақтау қиын; дауыс қате танылады</td><td>Шулы жерде жұмыс істемейді; басқалар естиді (құпиялылық); екпін мен тіл кедергі келтіреді, мысалы қазақ тілін нашар таниды</td></tr>
+<tr><td>NUI және жест (сенсор, Kinect)</td><td>Жестерді есте сақтау керек, олар әрдайым «табиғи» емес; жест сәтті болғаны белгісіз</td><td>«Горилла қолы»: қолды көтеріп ұстау тез шаршатады; кездейсоқ қимыл команда болып кетеді</td></tr>
+<tr><td>Spatial Computing (AR/VR, Apple Vision Pro)</td><td>Ақпарат тым көп, кеңістікте бағдар жоғалады; шынайы және виртуал заттар шатасады</td><td>Бас айналу, жүрек айну (киберауру); шлем ауыр; көз шаршайды</td></tr>
+<tr><td>Нейроинтерфейс (BCI, Neuralink)</td><td>Ойды бір нәрсеге ұзақ шоғырландыру керек, бұл өте шаршатады; дәлдігі төмен, баяу</td><td>Сенсорлар ыңғайсыз немесе операция қажет; әр жолы баптау керек; ой деректерінің құпиялылығы мен этикасы</td></tr>
+</tbody></table></div>
+<h4>GUI-мен салыстырғанда негізгі айырмашылық</h4>
+<ul>
+<li>GUI-де адам «көреді, таниды, басады», яғни тануға сүйенеді. Жаңа интерфейстерде «еске түсіреді, айтады немесе қимылдайды», яғни еске түсіру керек. Сондықтан ойға түсетін жүктеме жоғары.</li>
+<li>GUI-де кері байланыс анық: батырма басылғаны көрінеді. Жаңа интерфейстерде кері байланыс әлсіз.</li>
+<li>GUI-ді үстел басында аз қимылмен қолданамыз. Жаңа интерфейстерде бүкіл дене қатысады, сондықтан адам тез шаршайды.</li>
+</ul>
+<p><strong>Шешімдер:</strong> дыбыстық және көрнекі кері байланыс, «не айтуға болады?» деген кеңестер, қысқа сессиялар, классикалық батырмаларды қосалқы жол ретінде сақтау.</p>
+</div></article>
+</section>
+
+<!-- ============ 5-БӨЛІМ ============ -->
+<section class="part" id="b5"><h2><span>5-бөлім · 31–37</span>Есептер мен практикалық тапсырмалар</h2>
+
+<article class="q" id="q31"><h3><span class="n">31</span>Реакция уақытының орташа мәні</h3>
+<p class="ask">Веб-тренажерде бес өлшем нәтижесінде пайдаланушының реакция уақыты 310, 285, 340, 295 және 320 мс болды. Орташа мәнді есептеп, нәтижені интерфейс жобалау тұрғысынан түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> орташа реакция уақыты <b>310 мс</b>. Бұл қалыпты нәтиже. Интерфейс одан әлдеқайда тез, 100 мс ішінде жауап беруі керек.</p>
+<h4>Шешуі</h4>
+<div class="calc">1) Қосамыз:  310 + 285 + 340 + 295 + 320 = 1550 мс
+2) Бөлеміз:  1550 / 5 = 310 мс
+
+Жауабы: орташа мән = 310 мс</div>
+<p><strong>Қосымша (шашырау):</strong> ең аз мән 285 мс, ең көп мән 340 мс. Әр мәннің орташадан ауытқуы: 0, −25, +30, −15, +10. Олардың квадраттарының қосындысы: 0 + 625 + 900 + 225 + 100 = 1850. Стандартты ауытқу: s = √(1850 / 4) = √462,5 ≈ <strong>21,5 мс</strong>. Бұл орташаның 7%-ы ғана, яғни нәтиже тұрақты.</p>
+<h4>Интерфейс тұрғысынан түсіндіру</h4>
+<ul>
+<li>MHP бойынша ең қарапайым реакция ≈ 240 мс. 310 мс одан сәл көп, себебі адам сигналды көріп қана қоймай, аздап ойланады. Бұл қалыпты.</li>
+<li>Сондықтан жүйе 100 мс-тан тез жауап беруі керек. Әйтпесе адамның өз уақытына жүйенің кешігуі қосылып, интерфейс «баяу» сезіледі.</li>
+<li>Интерфейсте уақыт шектеуі болса (ойын, тест), ол кемінде ≈ 350 мс болуы керек (орташа + 2 стандартты ауытқу ≈ 353 мс). Әйтпесе кейбір адамдар үлгермейді.</li>
+<li>Бес өлшем аз. Сенімді қорытынды үшін көбірек адам мен өлшем керек.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q32"><h3><span class="n">32</span>Фиттс заңы бойынша есеп</h3>
+<p class="ask">Фиттс заңы бойынша (MT = a + b·ID, ID = log₂(D/W + 1)) a = 100 мс, b = 150 мс/бит болғанда, D = 240 px және W = 30 px батырма үшін қозғалыс уақытын есептеңіз. Батырма ені W = 60 px болса, нәтиже қалай өзгеретіндігін көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> W = 30 px болғанда MT ≈ <b>575 мс</b>, W = 60 px болғанда MT ≈ <b>448 мс</b>. Батырманы 2 есе кеңейтсек, уақыт 127 мс-қа (≈ 22%) азаяды.</p>
+<p>Берілгені: a = 100 мс, b = 150 мс/бит, D = 240 px.</p>
+<div class="calc">1-жағдай, W = 30 px:
+  D/W = 240 / 30 = 8
+  ID  = log₂(8 + 1) = log₂9 ≈ 3,17 бит
+  MT  = 100 + 150 × 3,17 ≈ 575,5 мс
+
+2-жағдай, W = 60 px:
+  D/W = 240 / 60 = 4
+  ID  = log₂(4 + 1) = log₂5 ≈ 2,32 бит
+  MT  = 100 + 150 × 2,32 ≈ 448,3 мс
+
+Айырмасы: 575,5 − 448,3 = 127,2 мс  →  127,2 / 575,5 ≈ 22% тезірек</div>
+<h4>Түсіндіру</h4>
+<ul>
+<li>Батырма үлкен болса, оны басу оңай әрі тез.</li>
+<li>Бірақ енін 2 есе үлкейткенде уақыт 2 есе емес, тек 22% азайды, себебі формулада логарифм бар.</li>
+<li>Қорытынды: маңызды батырмаларды үлкейту пайдалы, бірақ оларды шексіз үлкейтудің мәні жоқ. Белгілі бір өлшемнен кейін пайдасы өте аз болады, ал экрандағы орын таусылады.</li>
+</ul>
+<p><em>Есте сақта:</em> log₂9 – «2-ні қай дәрежеге шығарсақ 9 болады?» деген сұрақтың жауабы. 2³ = 8, сондықтан log₂9 үштен сәл көп, ≈ 3,17. Калькуляторда: log₂x = ln x / ln 2.</p>
+</div></article>
+
+<article class="q" id="q33"><h3><span class="n">33</span>Хик заңы бойынша есеп</h3>
+<p class="ask">Мәзірде 7 тармақ бар. Хик заңы бойынша (T = b·log₂(n + 1)) b = 150 мс болғанда, таңдау уақытын есептеңіз. Тармақтар саны 15-ке жеткенде уақыт қалай өзгереді және мәзірді қалай қайта құрған жөн екендігін түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> 7 тармақ болса, таңдау <b>450 мс</b>, 15 тармақ болса, <b>600 мс</b>. Тармақ саны екі еседен көп өсті, ал уақыт тек 150 мс-қа (≈ 33%) өсті. Дегенмен 15 тармақты мәзір ыңғайсыз, оны топтарға бөлу керек.</p>
+<div class="calc">n = 7:   T = 150 × log₂(7 + 1)  = 150 × log₂8  = 150 × 3 = 450 мс
+n = 15:  T = 150 × log₂(15 + 1) = 150 × log₂16 = 150 × 4 = 600 мс
+
+Өзгерісі: 600 − 450 = +150 мс  (≈ +33%)</div>
+<h4>Түсіндіру</h4>
+<ul>
+<li>Уақыт логарифммен өседі, сондықтан тармақ көбейгенде уақыт баяу өседі.</li>
+<li>Бірақ бұл формула тармақтар таныс әрі реттелген болғанда ғана дұрыс. Адам 15 тармақты басынан бастап оқып іздесе, уақыт әлдеқайда көп болады.</li>
+<li>15 тармақ жұмыс жадының көлемінен (7±2) асады, сондықтан адам шатасады.</li>
+</ul>
+<h4>Мәзірді қалай қайта құру керек</h4>
+<ol>
+<li>Тармақтарды мағынасы бойынша 3–4 топқа бөлу, топтардың арасына сызық немесе тақырып қою.</li>
+<li>Ең жиі қолданылатын 3–5 тармақты жоғарыға шығару.</li>
+<li>Сирек қолданылатындарды «Тағы…» ішіне жасыру.</li>
+<li>Тармақтарды логикалық немесе әліпби ретімен орналастыру.</li>
+<li>Тармақ көп болса, іздеу өрісін қосу.</li>
+</ol>
+<p><em>Мысал:</em> 15 тармақты баптаулар мәзірін «Аккаунт», «Хабарламалар», «Құпиялылық», «Көмек» деген 4 топқа бөлеміз.</p>
+</div></article>
+
+<article class="q" id="q34"><h3><span class="n">34</span>Фиттс заңын тексеретін скрипт алгоритмі</h3>
+<p class="ask">Фиттс заңын эксперименттік тексеруге арналған Python/JS скриптінің алгоритмін сипаттаңыз: а) Нысан параметрлерін (D, W, қайталау саны) таңдап, шарттар кестесін құрыңыз. ә) Әр шарт үшін ID-ді есептеңіз және ID бойынша MT-ны сызықтық регрессиямен өңдеу тәртібін жазыңыз. б) Нәтижелерді журналға жазу құрылымын (өрістер, бір жолдың үлгісі) көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> бағдарлама экранда әртүрлі қашықтықта әртүрлі өлшемдегі нысандарды көрсетеді. Адам оларды басады, ал біз әр басудың уақытын жазамыз. Соңында ID мен уақыттың арасындағы байланыс түзу сызық екенін тексереміз.</p>
+<h4>а) Параметрлер мен шарттар кестесі</h4>
+<ul>
+<li><strong>D</strong> (қашықтық): 128, 256, 512 px</li>
+<li><strong>W</strong> (нысанның ені): 16, 32, 64 px</li>
+<li>3 × 3 = <strong>9 шарт</strong>; әр шартта 15–20 қайталау; 10–12 қатысушы</li>
+<li>Адам үйреніп алмауы үшін шарттар кездейсоқ ретпен беріледі</li>
+</ul>
+<div class="tw"><table>
+<thead><tr><th>D, px</th><th>W, px</th><th>ID = log₂(D/W + 1), бит</th></tr></thead>
+<tbody>
+<tr><td>128</td><td>64</td><td>1,58</td></tr>
+<tr><td>128</td><td>32</td><td>2,32</td></tr>
+<tr><td>256</td><td>64</td><td>2,32</td></tr>
+<tr><td>128</td><td>16</td><td>3,17</td></tr>
+<tr><td>256</td><td>32</td><td>3,17</td></tr>
+<tr><td>512</td><td>64</td><td>3,17</td></tr>
+<tr><td>256</td><td>16</td><td>4,09</td></tr>
+<tr><td>512</td><td>32</td><td>4,09</td></tr>
+<tr><td>512</td><td>16</td><td>5,04</td></tr>
+</tbody></table></div>
+<h4>ә) Өңдеу тәртібі</h4>
+<ol>
+<li>Нысанды көрсетіп, уақытты бастаймыз (start).</li>
+<li>Адам басқанда уақытты тоқтатамыз: MT = end − start. Басу нысанға тиді ме (hit), соны жазамыз.</li>
+<li>Нысаннан тыс басуларды және тым ұзақ немесе тым қысқа нәтижелерді (орташадан ±3 стандартты ауытқу) алып тастаймыз.</li>
+<li>Әр шарт үшін орташа MT табамыз.</li>
+<li>MT = a + b·ID түзуін саламыз (сызықтық регрессия, ең кіші квадраттар әдісі):<br>
+b = Σ(ID − ID̄)(MT − MT̄) / Σ(ID − ID̄)²,  a = MT̄ − b·ID̄</li>
+<li>Сапасын тексереміз: R² &gt; 0,9 болса, Фиттс заңы орындалады. Қосымша есептеуге болады: өткізу қабілеті TP = ID / MT (бит/с).</li>
+</ol>
+<p>Python-да бір жолмен: <code>b, a = numpy.polyfit(ID, MT, 1)</code></p>
+<div class="code"><button class="cp" type="button">Көшіру</button><pre><code>// Эксперименттің негізгі циклі (JS)
+for (const c of shuffle(conditions)) {          // 9 шарт, кездейсоқ ретпен
+  for (let i = 0; i &lt; REPS; i++) {
+    const target = showTarget(c.D, c.W);
+    const start = performance.now();
+    const click = await waitClick();
+    log({ D: c.D, W: c.W, ID: Math.log2(c.D / c.W + 1),
+          MT: performance.now() - start, hit: target.contains(click) });
+  }
+}</code></pre></div>
+<h4>б) Журнал құрылымы (CSV)</h4>
+<p>Өрістер: <code>participant_id, trial, D, W, ID, start_ms, end_ms, MT_ms, click_x, click_y, hit, device</code></p>
+<p>Бір жолдың үлгісі: <code>P03, 12, 256, 32, 3.17, 10234, 10812, 578, 640, 362, 1, mouse</code></p>
+<p><em>hit = 1</em> – нысанға тиді, <em>hit = 0</em> – тимеді; <em>device</em> – тінтуір, тачпад немесе сенсор.</p>
+</div></article>
+
+<article class="q" id="q35"><h3><span class="n">35</span>Action Cycle Mapping: университет порталынан анықтама алу</h3>
+<p class="ask">Университет порталының бір әрекетін (мысалы, анықтама тапсырыс беру) таңдап, Action Cycle Mapping кестесін толтырыңыз: Норманның әрекет кезеңдері бойынша мақсат, орындау және бағалау қадамдарын көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> анықтамаға тапсырыс беру әрекетін Норманның 7 кезеңіне бөлеміз. Әр кезеңде студенттің не істейтінін және интерфейстің оған қалай көмектесетінін жазамыз.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Кезең</th><th>Бөлігі</th><th>Студент не істейді</th><th>Интерфейс қалай көмектеседі</th></tr></thead>
+<tbody>
+<tr><td>1. Мақсат</td><td>Мақсат</td><td>«Әскери комиссариатқа оқу орнынан анықтама керек»</td><td>–</td></tr>
+<tr><td>2. Ниет</td><td>Орындау</td><td>«Анықтамаға порталдан тапсырыс беремін»</td><td>Басты бетте «Анықтамалар» бөлімі бірден көрінеді</td></tr>
+<tr><td>3. Әрекет жоспары</td><td>Орындау</td><td>Кіру → «Анықтамалар» → түрін таңдау → қайда ұсынылатынын жазу → «Жіберу»</td><td>Қадам индикаторы (1/3), түсінікті атаулар</td></tr>
+<tr><td>4. Орындау</td><td>Орындау</td><td>Форманы толтырып, «Жіберу» батырмасын басады</td><td>Аты-жөні мен тобы өздігінен толтырылған; «Жіберу» батырмасы үлкен әрі анық</td></tr>
+<tr><td>5. Қабылдау</td><td>Бағалау</td><td>Экрандағы хабарды көреді</td><td>Жасыл хабарлама: «Өтінім қабылданды, № 1234»</td></tr>
+<tr><td>6. Түсіндіру</td><td>Бағалау</td><td>«Сұрау жіберілді, дайын болғанда хабарлайды» деп түсінеді</td><td>Мәртебесі: «Өңделуде», дайын болу мерзімі: 2 жұмыс күні</td></tr>
+<tr><td>7. Салыстыру</td><td>Бағалау</td><td>«Анықтаманы алдым ба? Мақсатыма жеттім бе?»</td><td>Email немесе push хабарлама, «Дайын» мәртебесі, «PDF жүктеу» батырмасы</td></tr>
+</tbody></table></div>
+<p><strong>Қорытынды:</strong> 2–4-кезеңдерде орындау алшақтығын азайтамыз (не істеу керек екені анық), ал 5–7-кезеңдерде бағалау алшақтығын азайтамыз (не болғаны анық).</p>
+</div></article>
+
+<article class="q" id="q36"><h3><span class="n">36</span>Студенттерге арналған мобильді қосымша: асхана</h3>
+<p class="ask">Студенттерге арналған мобильді қосымша үшін (мысалы, топ кестесі немесе асхана) жобалаңыз: а) Пайдаланушы интервьюіне 5 ашық сұрақ құрастырыңыз. Бір Persona жасаңыз: аты, жасы, мақсаты, мәселелері, мінез-құлқы, цитата. б) Осы Persona үшін 5 кезеңді CJM кестесін толтырыңыз: әрекет, эмоция (1–5), мәселе, мүмкіндік.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> асханаға алдын ала тапсырыс беретін қосымша жобалаймыз. Алдымен студенттерден сұрап, содан кейін типтік студенттің (Persona) жолын CJM кестесінде сызамыз.</p>
+<h4>а) Интервьюге 5 ашық сұрақ</h4>
+<p><em>Ашық сұраққа «иә» немесе «жоқ» деп қана жауап беруге болмайды, адам өз сөзімен айтып береді.</em></p>
 <ol>
 <li>Асханаға әдетте қашан және қалай барасыз?</li>
-<li>Асханада ең көп уақытты не алады?</li>
-<li>Тамақ таңдағанда не маңызды (баға, уақыт, мәзір)?</li>
+<li>Асханада сіздің ең көп уақытыңызды не алады?</li>
+<li>Тамақ таңдағанда сіз үшін не маңызды: бағасы, уақыт па, әлде мәзір ме?</li>
 <li>Соңғы рет асханада қандай қиындыққа тап болдыңыз?</li>
 <li>Тапсырысты алдын ала беру мүмкіндігі болса, оны қалай елестетесіз?</li>
 </ol>
-<p><strong>Persona:</strong></p>
+<h4>Persona</h4>
 <ul>
-<li><strong>Аты:</strong> Айгерім, <strong>жасы:</strong> 20, 3-курс студенті.</li>
-<li><strong>Мақсаты:</strong> үзілісте (15–20 мин) тез әрі арзан тамақтану.</li>
+<li><strong>Аты:</strong> Айгерім. <strong>Жасы:</strong> 20, 3-курс студенті.</li>
+<li><strong>Мақсаты:</strong> 15–20 минуттық үзілісте тез әрі арзан тамақтану.</li>
 <li><strong>Мәселелері:</strong> кезек ұзақ, мәзір мен баға алдын ала белгісіз, қолма-қол ақша жоқ.</li>
-<li><strong>Мінез-құлқы:</strong> смартфонды үнемі қолданады, Kaspi арқылы төлейді, сабақ арасында асығыс.</li>
-<li><strong>Цитата:</strong> «Үзіліс 20 минут, оның 15-і кезекте өтеді».</li>
+<li><strong>Мінез-құлқы:</strong> телефонын үнемі қолданады, Kaspi арқылы төлейді, сабақ арасында асығып жүреді.</li>
+<li><strong>Цитата:</strong> «Үзіліс 20 минут, оның 15 минуты кезекте өтеді».</li>
 </ul>
-<p><strong>б) CJM (5 кезең):</strong></p>
+<h4>б) CJM: 5 кезең</h4>
 <div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Кезең</th>
-<th>Әрекет</th>
-<th>Эмоция (1–5)</th>
-<th>Мәселе</th>
-<th>Мүмкіндік</th>
-</tr>
-</thead>
+<thead><tr><th>Кезең</th><th>Әрекет</th><th>Эмоция (1–5)</th><th>Мәселе</th><th>Мүмкіндік</th></tr></thead>
 <tbody>
-<tr>
-<td>1. Мәзірді білу</td>
-<td>Қосымшадан бүгінгі мәзірді қарау</td>
-<td>3</td>
-<td>Мәзір жаңартылмаған</td>
-<td>Асхана админіне күнделікті жаңарту панелі</td>
-</tr>
-<tr>
-<td>2. Таңдау</td>
-<td>Тағам мен уақытты таңдау</td>
-<td>4</td>
-<td>Тағам бітіп қалуы мүмкін</td>
-<td>«Қалды: 5 порция» көрсеткіші</td>
-</tr>
-<tr>
-<td>3. Төлеу</td>
-<td>Kaspi / карта арқылы төлеу</td>
-<td>3</td>
-<td>Төлем қатесі</td>
-<td>Бір рет басып төлеу, қайта жіберу</td>
-</tr>
-<tr>
-<td>4. Күту</td>
-<td>Дайын болу хабарламасын күту</td>
-<td>2</td>
-<td>Уақыты белгісіз</td>
-<td>Push-хабарлама, таймер</td>
-</tr>
-<tr>
-<td>5. Алу</td>
-<td>QR кодпен тамақты алу</td>
-<td>5</td>
-<td>Кезекте QR іздеу</td>
-<td>QR басты экранда, жарықтық автоматты</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q37"><h3><span class="n">37</span>Корпоративтік жүйе: Wireframe-сценарий, навигация, Hi-Fi</h3><div class="a"><p><strong>Сценарий (user flow):</strong> Кіру экраны (логин, құпиясөз, «Кіру», «Құпиясөзді ұмыттым») → сәтті кіру → Тізім экраны (іздеу, фильтр, кесте/карточкалар, пагинация, «+ Қосу») → жолды басу → Мәліметтер экраны (өрістер, «Өңдеу», «Жою», «Артқа» / breadcrumbs). Қате логин → сол экранда қате хабары.</p>
-<p><strong>Figma-дағы навигация схемасы:</strong></p>
+<tr><td>1. Мәзірмен танысу</td><td>Қосымшадан бүгінгі мәзірді қарайды</td><td>3 😐</td><td>Мәзір жаңартылмаған</td><td>Асхана әкімшісіне мәзірді күнде жаңартатын панель</td></tr>
+<tr><td>2. Таңдау</td><td>Тағам мен алу уақытын таңдайды</td><td>4 🙂</td><td>Тағам бітіп қалуы мүмкін</td><td>«Қалды: 5 порция» деген көрсеткіш</td></tr>
+<tr><td>3. Төлеу</td><td>Kaspi немесе карта арқылы төлейді</td><td>3 😐</td><td>Төлем қатесі</td><td>Бір басумен төлеу, қатеден кейін қайта жіберу</td></tr>
+<tr><td>4. Күту</td><td>Тамақ дайын болғанын күтеді</td><td>2 🙁</td><td>Қашан дайын болатыны белгісіз</td><td>Push-хабарлама және кері санақ таймері</td></tr>
+<tr><td>5. Алу</td><td>QR кодты көрсетіп, тамағын алады</td><td>5 😀</td><td>Кезекте QR кодты іздеп қалады</td><td>QR код басты экранда, экран жарықтығы өздігінен артады</td></tr>
+</tbody></table></div>
+<p><strong>Ең ауыр нүкте</strong> – 4-кезең (күту). Ең алдымен соны жақсарту керек.</p>
+</div></article>
+
+<article class="q" id="q37"><h3><span class="n">37</span>Корпоративтік жүйе: Wireframe-сценарий, навигация, Hi-Fi</h3>
+<p class="ask">Корпоративтік жүйенің үш экранына (кіру, тізім, мәліметтер) арналған Wireframe-прототиптің сценарийін құрастырып, Figma-да жасалатын навигация схемасын және Hi-Fi кезеңінде қосылатын UI-kit компоненттері мен анимацияларын сипаттаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> пайдаланушы жүйеге кіреді, тізімнен жазбаны табады және оның мәліметтерін ашады. Алдымен осы жолды сұр wireframe түрінде саламыз, Figma-да экрандарды байланыстырамыз, ал Hi-Fi кезеңінде түс, компоненттер және анимация қосамыз.</p>
+<h4>Сценарий (user flow)</h4>
+<ol>
+<li><strong>Кіру экраны:</strong> логин, құпиясөз, «Кіру» және «Құпиясөзді ұмыттым» батырмалары. Құпиясөз қате болса, сол экранда қызыл хабар шығады.</li>
+<li><strong>Тізім экраны</strong> (мысалы, қызметкерлер тізімі): жоғарыда іздеу мен сүзгі, ортада кесте, төменде беттерге бөлу (пагинация), «+ Қосу» батырмасы.</li>
+<li><strong>Мәліметтер экраны:</strong> таңдалған жазбаның барлық өрістері, «Өңдеу», «Жою» және «Артқа» батырмалары; жоғарыда нан үгінділері: «Тізім › Иванов А.».</li>
+</ol>
+<div class="calc">[Кіру] ──сәтті──▶ [Тізім] ──жолды басу──▶ [Мәліметтер]
+  │  ▲                ▲                         │
+  └──┘ қате логин     └───────── «Артқа» ───────┘</div>
+<h4>Figma-дағы навигация схемасы</h4>
 <ul>
-<li>Әр экран – жеке Frame; Prototype режимінде байланыстар: «Кіру» → On click → Navigate to «Тізім»; тізім жолы → «Мәліметтер»; «Артқа» → Back.</li>
-<li>Бүйір мәзір / header – Component ретінде, барлық экранда бірдей.</li>
-<li>Flow starting point – «Кіру» экраны.</li>
+<li>Әр экран жеке Frame ретінде салынады.</li>
+<li>Prototype режимінде байланыстар жасалады: «Кіру» → On click → Navigate to «Тізім»; кестенің жолы → «Мәліметтер»; «Артқа» → Back.</li>
+<li>Flow starting point (басталатын нүкте) – «Кіру» экраны.</li>
+<li>Сайт басы (header) мен бүйір мәзір Component ретінде жасалып, барлық экранда бірдей қолданылады.</li>
 </ul>
-<p><strong>Hi-Fi кезеңінде қосылатын UI-kit компоненттері:</strong> түстер мен типография стильдері (design tokens), батырмалар (primary/secondary/danger, күйлері: default, hover, pressed, disabled), input өрістері (қате күйімен), кесте, пагинация, бүйір мәзір, модальды терезе (жоюды растау), toast-хабарламалар, иконкалар жиынтығы, Auto Layout пен Variants.</p>
-<p><strong>Анимациялар:</strong> Smart Animate экрандар арасында (200–300 мс, Ease Out), батырма hover/press, модальды терезенің пайда болуы (fade + scale), жүктеу спиннері мен skeleton, toast-тың сырғып шығуы.</p></div></article></section><section class="part" id="b6"><h2><span>6-бөлім · 38–44</span>Есептер мен практикалық тапсырмалар</h2><article class="q" id="q38"><h3><span class="n">38</span>WCAG бұзушылықтары және түзету</h3><div class="a"><div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Мәселе</th>
-<th>Бұзылған принцип / критерий</th>
-<th>Түзету</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Мәтін контрасты 2,5:1</td>
-<td><strong>Perceivable</strong>, 1.4.3 Contrast (AA): кәдімгі мәтінге ≥ 4,5:1, үлкен мәтінге (≥ 18 pt) ≥ 3:1</td>
-<td>Түстерді өзгерту: мысалы, ақ фондағы #767676 (4,54:1) немесе қараңғырақ; WebAIM Contrast Checker арқылы тексеру</td>
-</tr>
-<tr>
-<td>Суреттерде alt жоқ</td>
-<td><strong>Perceivable</strong>, 1.1.1 Non-text Content (A)</td>
-<td>Мағыналы суретке <code>alt="Студенттер кітапханада"</code>, безендіру суретіне <code>alt=""</code>; батырма-иконкаға <code>aria-label</code></td>
-</tr>
-<tr>
-<td>Мәзір тек тінтуірмен басқарылады</td>
-<td><strong>Operable</strong>, 2.1.1 Keyboard (A), 2.4.7 Focus Visible (AA)</td>
-<td><code>&lt;button&gt;</code>/<code>&lt;a&gt;</code> элементтерін қолдану (div емес), Tab/Enter/Space/Esc және бағыттауыш пернелер, көрінетін <code>:focus-visible</code> стилі, <code>aria-expanded</code>, <code>aria-haspopup</code></td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q39"><h3><span class="n">39</span>«Тапсырмалар тізімі» (React)</h3><div class="a"><p><strong>а) Компоненттер ағашы:</strong></p>
-<div class="code"><button class="cp" type="button">Көшіру</button><pre><code>App
-├── Header
-├── TaskForm        (енгізу өрісі + «Қосу»)
-├── FilterBar       (Барлығы / Белсенді / Орындалған)
-└── TaskList
-    └── TaskItem ×N (чекбокс, мәтін, «Жою»)
-</code></pre></div>
-<p><strong>ә) Күй мен оқиғалар кестесі:</strong></p>
+<h4>Hi-Fi кезеңінде қосылатын UI-kit компоненттері</h4>
+<ul>
+<li>Түстер мен шрифт стильдері (дизайн токендер).</li>
+<li>Батырмалар: негізгі, қосымша және қауіпті (қызыл); олардың күйлері – қалыпты, hover, басылған, белсенді емес.</li>
+<li>Енгізу өрістері, қате күйімен бірге.</li>
+<li>Кесте, пагинация, бүйір мәзір.</li>
+<li>Модальды терезе (мысалы, «Жоюды растаңыз»), toast-хабарламалар, иконкалар жиынтығы.</li>
+<li>Figma-да Auto Layout пен Variants.</li>
+</ul>
+<h4>Анимациялар</h4>
+<ul>
+<li>Экрандар арасында Smart Animate, 200–300 мс, Ease Out.</li>
+<li>Батырмаға курсор келгенде және басылғанда өзгеру.</li>
+<li>Модальды терезенің біртіндеп пайда болуы (fade + scale).</li>
+<li>Жүктеу спиннері немесе skeleton (сұр «қаңқа» блоктар).</li>
+<li>Toast-хабарламаның шетінен сырғып шығуы.</li>
+</ul>
+</div></article>
+</section>
+
+<!-- ============ 6-БӨЛІМ ============ -->
+<section class="part" id="b6"><h2><span>6-бөлім · 38–44</span>Есептер мен практикалық тапсырмалар</h2>
+
+<article class="q" id="q38"><h3><span class="n">38</span>WCAG бұзушылықтары және түзету</h3>
+<p class="ask">Веб-бетте мынадай мәселелер табылды дейік: мәтін контрасты 2,5:1, суреттерде баламалы мәтін (alt) жоқ, мәзірді тек тінтуірмен басқаруға болады. Қай WCAG принциптері бұзылғанын анықтап, әрқайсысына түзету ұсыныңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> алғашқы екі мәселе <b>Perceivable</b> (қабылдауға болады) принципін бұзады: нашар көретін адам мәтінді оқи алмайды, ал соқыр адам суретті «көрмейді». Үшінші мәселе <b>Operable</b> (басқаруға болады) принципін бұзады: тінтуірді қолдана алмайтын адам мәзірді аша алмайды.</p>
 <div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Күй / оқиға</th>
-<th>Қайда сақталады</th>
-<th>Әрекеті</th>
-</tr>
-</thead>
+<thead><tr><th>Мәселе</th><th>Бұзылған принцип пен критерий</th><th>Түзету</th></tr></thead>
 <tbody>
-<tr>
-<td><code>tasks</code> (массив)</td>
-<td>App</td>
-<td>Барлық тапсырмалар тізімі</td>
-</tr>
-<tr>
-<td><code>filter</code></td>
-<td>App</td>
-<td>Қай тапсырмалар көрінетінін анықтайды</td>
-</tr>
-<tr>
-<td><code>text</code> (енгізу өрісі)</td>
-<td>TaskForm (жергілікті)</td>
-<td>Енгізіліп жатқан мәтін</td>
-</tr>
-<tr>
-<td><code>onAdd</code> оқиғасы</td>
-<td>TaskForm → App</td>
-<td>Жаңа тапсырма қосады</td>
-</tr>
-<tr>
-<td><code>onToggle</code> оқиғасы</td>
-<td>TaskItem → App</td>
-<td><code>done</code> мәнін ауыстырады</td>
-</tr>
-<tr>
-<td><code>onDelete</code> оқиғасы</td>
-<td>TaskItem → App</td>
-<td>Тапсырманы жояды</td>
-</tr>
-<tr>
-<td><code>onFilterChange</code></td>
-<td>FilterBar → App</td>
-<td>Сүзгіні өзгертеді</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>б) Бір бағытты ағын:</strong> деректер жоғарыдан төмен <strong>props</strong> арқылы беріледі (App → TaskList → TaskItem), ал өзгеріс төменнен жоғары <strong>callback</strong> (оқиға) арқылы келеді. Күйді тек оның иесі (App) өзгертеді → жаңа күй → қайта рендер. Бұл қателерді іздеуді жеңілдетеді.</p>
-<div class="code"><button class="cp" type="button">Көшіру</button><pre><code class="language-jsx">const [tasks, setTasks] = useState([]);           // App
+<tr><td>Мәтін контрасты 2,5:1</td><td><strong>Perceivable</strong>, 1.4.3 Contrast (AA): кәдімгі мәтінге кемінде 4,5:1, үлкен мәтінге (≥ 18 pt) кемінде 3:1 керек</td><td>Мәтінді қараңғырақ ету: ақ фонда <code>#767676</code> (4,5:1) немесе <code>#595959</code> (7:1). WebAIM Contrast Checker арқылы тексеру</td></tr>
+<tr><td>Суреттерде alt жоқ</td><td><strong>Perceivable</strong>, 1.1.1 Non-text Content (A)</td><td>Мағынасы бар суретке: <code>alt="Студенттер кітапханада"</code>. Тек әшекей суретке бос alt: <code>alt=""</code>. Тек иконкасы бар батырмаға: <code>aria-label</code></td></tr>
+<tr><td>Мәзір тек тінтуірмен басқарылады</td><td><strong>Operable</strong>, 2.1.1 Keyboard (A) және 2.4.7 Focus Visible (AA)</td><td><code>&lt;div&gt;</code> орнына <code>&lt;button&gt;</code> мен <code>&lt;a&gt;</code> қолдану; Tab, Enter, Space, Esc және көрсеткі пернелерімен басқару; фокус анық көрініп тұруы (<code>:focus-visible</code>); <code>aria-expanded</code> атрибуты</td></tr>
+</tbody></table></div>
+<div class="code"><button class="cp" type="button">Көшіру</button><pre><code>&lt;!-- Нашар --&gt;
+&lt;div class="menu" onclick="open()"&gt;Мәзір&lt;/div&gt;
+
+&lt;!-- Дұрыс --&gt;
+&lt;button aria-expanded="false" aria-controls="m1"&gt;Мәзір&lt;/button&gt;
+&lt;ul id="m1" hidden&gt;…&lt;/ul&gt;</code></pre></div>
+</div></article>
+
+<article class="q" id="q39"><h3><span class="n">39</span>«Тапсырмалар тізімі» (React)</h3>
+<p class="ask">«Тапсырмалар тізімі» интерфейсін React/Vue/Angular негізінде жобалаңыз. а) Компоненттер ағашын сызыңыз. ә) Күй (state) мен оқиғалардың (events) кестесін толтырыңыз: ол қайда сақталады және қандай әрекет жасайды. б) Деректердің бір бағытты ағынын түсіндіріп, «тапсырма қосу» әрекетінің қысқа кодын жазыңыз (5–8 жол, псевдокод болады).</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> барлық тапсырмалар бас компонентте (App) сақталады. Деректер жоғарыдан төмен беріледі (props), ал өзгерістер туралы хабар төменнен жоғары оқиға арқылы келеді (callback). Бұл – бір бағытты ағын.</p>
+<h4>а) Компоненттер ағашы</h4>
+<div class="code"><button class="cp" type="button">Көшіру</button><pre><code>App                    (бүкіл күй осында: tasks, filter)
+├── Header             (тақырып)
+├── TaskForm           (енгізу өрісі + «Қосу» батырмасы)
+├── FilterBar          (Барлығы / Белсенді / Орындалған)
+└── TaskList
+    └── TaskItem ×N    (белгі қою, мәтін, «Жою» батырмасы)</code></pre></div>
+<h4>ә) Күй мен оқиғалар кестесі</h4>
+<div class="tw"><table class="stack">
+<thead><tr><th>Күй немесе оқиға</th><th>Қайда сақталады</th><th>Не істейді</th></tr></thead>
+<tbody>
+<tr><td><code>tasks</code> (массив)</td><td>App</td><td>Барлық тапсырмалардың тізімі</td></tr>
+<tr><td><code>filter</code></td><td>App</td><td>Қай тапсырмалар көрінетінін анықтайды</td></tr>
+<tr><td><code>text</code></td><td>TaskForm (тек өз ішінде)</td><td>Өріске жазылып жатқан мәтін</td></tr>
+<tr><td><code>onAdd</code> оқиғасы</td><td>TaskForm → App</td><td>Жаңа тапсырма қосады</td></tr>
+<tr><td><code>onToggle</code> оқиғасы</td><td>TaskItem → App</td><td>Тапсырманы «орындалды» немесе «орындалмады» деп белгілейді</td></tr>
+<tr><td><code>onDelete</code> оқиғасы</td><td>TaskItem → App</td><td>Тапсырманы жояды</td></tr>
+<tr><td><code>onFilterChange</code> оқиғасы</td><td>FilterBar → App</td><td>Сүзгіні ауыстырады</td></tr>
+</tbody></table></div>
+<h4>б) Бір бағытты ағын</h4>
+<ol>
+<li>App тапсырмалар тізімін <strong>props</strong> арқылы төмен береді: App → TaskList → TaskItem.</li>
+<li>Пайдаланушы бір нәрсе жасағанда (мысалы, «Қосу» басқанда), төменгі компонент жоғарыға <strong>оқиға</strong> жібереді: <code>onAdd(text)</code>.</li>
+<li>Күйді тек оның иесі App өзгертеді. Жаңа күй пайда болғанда экран өздігінен қайта сызылады.</li>
+</ol>
+<p>Деректер бір ғана жолмен өзгеретіндіктен, қатені табу оңай.</p>
+<div class="code"><button class="cp" type="button">Көшіру</button><pre><code>// App: күй және қосу функциясы
+const [tasks, setTasks] = useState([]);
 const addTask = (text) =&gt;
   setTasks(prev =&gt; [...prev, { id: Date.now(), text, done: false }]);
 
-// TaskForm
+// TaskForm: «Қосу» басылғанда
 const submit = (e) =&gt; {
   e.preventDefault();
   if (text.trim()) { onAdd(text.trim()); setText(''); }
-};
-</code></pre></div></div></article><article class="q" id="q40"><h3><span class="n">40</span>Arduino/ESP32: OLED + энкодер, 4 тармақты мәзір</h3><div class="a"><p><strong>а) Мәзір тармақтары:</strong> 1. Өлшеу (датчик мәндері), 2. Баптаулар (жарықтық, бірліктер), 3. Журнал (соңғы өлшеулер), 4. Ақпарат (нұсқа, батарея).</p>
-<p><strong>Жүйе күйлері:</strong> <code>IDLE</code> (басты экран) → <code>MENU</code> (тармақты таңдау) → <code>SUBMENU</code> (тармақ ішінде) → <code>EDIT</code> (параметрді өзгерту); <code>SLEEP</code> (экран сөнген).</p>
-<p><strong>ә) Күй диаграммасы / өтулер кестесі:</strong></p>
-<div class="tw"><table class="">
-<thead>
-<tr>
-<th>Күй</th>
-<th>Бұру (↻/↺)</th>
-<th>Қысқа басу</th>
-<th>Ұзақ басу (&gt; 1 с)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>IDLE</td>
-<td>→ MENU</td>
-<td>→ MENU</td>
-<td>→ SLEEP</td>
-</tr>
-<tr>
-<td>MENU</td>
-<td>Курсор келесі/алдыңғы тармаққа (шеңбер бойымен)</td>
-<td>→ SUBMENU (таңдалған)</td>
-<td>→ IDLE</td>
-</tr>
-<tr>
-<td>SUBMENU</td>
-<td>Ішкі пункттер бойынша жылжу</td>
-<td>→ EDIT (параметр болса)</td>
-<td>→ MENU (артқа)</td>
-</tr>
-<tr>
-<td>EDIT</td>
-<td>Мәнді ± өзгерту</td>
-<td>Сақтау → SUBMENU</td>
-<td>Болдырмау → SUBMENU</td>
-</tr>
-<tr>
-<td>SLEEP</td>
-<td>→ IDLE (ояту)</td>
-<td>→ IDLE</td>
-<td>–</td>
-</tr>
-</tbody>
-</table></div>
-<p>30 с әрекетсіздік → кез келген күйден SLEEP.</p>
-<p><strong>б) OLED орналасуы (128×64):</strong> жоғарғы жол 16 px – тақырып және батарея/уақыт; астында 3–4 тармақ, әрқайсысы ≈12 px; таңдалған тармақ инверсиямен (ақ фонда қара мәтін); оң жақта жылжу жолағы (scrollbar); шрифт ≥ 8 px. Тек өзгеріс болғанда қайта сызу (u8g2, буфер).</p>
-<p><strong>Энкодерді оңтайландыру:</strong></p>
+};</code></pre></div>
+</div></article>
+
+<article class="q" id="q40"><h3><span class="n">40</span>Arduino/ESP32: OLED + энкодер, 4 тармақты мәзір</h3>
+<p class="ask">Arduino/ESP32 негізіндегі OLED экраны мен бір энкодері бар құрылғыға төрт тармақты мәзір жобалаңыз. а) Мәзір тармақтарын және жүйе күйлерін анықтаңыз. ә) Күй диаграммасын (state diagram) сызып, энкодер әрекеттерінің (бұру, қысқа басу, ұзақ басу) өтулерін кесте түрінде беріңіз. б) OLED экранының орналасуын және энкодерді оңтайландыру шараларын (дірілді сүзу, кері байланыс) сипаттаңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> энкодерді бұрсақ, курсор мәзір бойымен жылжиды. Қысқа басу – таңдау, ұзақ басу – артқа қайту. Құрылғы бірнеше «күйде» болады, ал энкодер әрекеттері оны бір күйден екіншісіне ауыстырады.</p>
+<h4>а) Мәзір тармақтары және күйлер</h4>
+<p><strong>Тармақтар:</strong> 1. Өлшеу (датчик мәндері) · 2. Баптаулар (жарықтық, өлшем бірліктері) · 3. Журнал (соңғы өлшеулер) · 4. Ақпарат (нұсқа, батарея).</p>
+<p><strong>Жүйе күйлері:</strong></p>
 <ul>
-<li><strong>Дірілді сүзу (debounce):</strong> батырмаға 20–50 мс, энкодерге күй машинасы (Gray-код кестесі) немесе үзіліс (interrupt) + 1–5 мс сүзгі; аппараттық RC-сүзгі (10 кОм + 10–100 нФ).</li>
-<li><strong>Үдеу:</strong> жылдам бұрағанда қадам ×5/×10.</li>
-<li><strong>Кері байланыс:</strong> курсордың лезде жылжуы, зуммердің қысқа «тық» дыбысы, сақтағанда «✓» белгісі, ұзақ басуда прогресс-индикатор.</li>
-<li><strong>Ұзақ уақыт жанып тұрудан қорғау:</strong> OLED күйіп кетпеуі үшін жарықтықты азайту / ұйқы режимі.</li>
-</ul></div></article><article class="q" id="q41"><h3><span class="n">41</span>CLI қате хабарламасының дизайны</h3><div class="a"><p>Пайдаланушы енгізгені: <code>tool --fiel data.txt</code></p>
-<p><strong>Ұсынылатын жауап:</strong></p>
+<li><code>IDLE</code> – басты экран (уақыт, негізгі мән);</li>
+<li><code>MENU</code> – мәзір, тармақ таңдалып жатыр;</li>
+<li><code>SUBMENU</code> – тармақтың ішінде;</li>
+<li><code>EDIT</code> – параметр мәні өзгертіліп жатыр;</li>
+<li><code>SLEEP</code> – экран сөнген.</li>
+</ul>
+<h4>ә) Күй диаграммасы</h4>
+<div class="calc">        басу / бұру              қысқа басу            қысқа басу
+[IDLE] ───────────▶ [MENU] ───────────▶ [SUBMENU] ───────────▶ [EDIT]
+  ▲  ▲                │  ▲                  │  ▲                  │
+  │  └─── ұзақ басу ──┘  └──── ұзақ басу ───┘  └─ басу (сақтау) ─┘
+  │                                              немесе ұзақ (болдырмау)
+  └── кез келген әрекет ── [SLEEP] ◀── 30 с әрекетсіздік (кез келген күйден)</div>
+<div class="tw"><table>
+<thead><tr><th>Күй</th><th>Бұру ↻/↺</th><th>Қысқа басу</th><th>Ұзақ басу (&gt; 1 с)</th></tr></thead>
+<tbody>
+<tr><td>IDLE</td><td>→ MENU</td><td>→ MENU</td><td>→ SLEEP</td></tr>
+<tr><td>MENU</td><td>Курсор келесі немесе алдыңғы тармаққа жылжиды (шеңбер бойымен)</td><td>→ SUBMENU (таңдалған тармақ)</td><td>→ IDLE</td></tr>
+<tr><td>SUBMENU</td><td>Ішкі пункттер бойымен жылжу</td><td>→ EDIT (параметр болса)</td><td>→ MENU (артқа)</td></tr>
+<tr><td>EDIT</td><td>Мәнді арттыру немесе азайту</td><td>Сақтау → SUBMENU</td><td>Болдырмау → SUBMENU</td></tr>
+<tr><td>SLEEP</td><td>→ IDLE (ояту)</td><td>→ IDLE</td><td>–</td></tr>
+</tbody></table></div>
+<h4>б) OLED экранының орналасуы (128×64)</h4>
+<div class="calc">┌────────────────────────────┐
+│ МӘЗІР            🔋 87%  ▲ │  ← тақырып жолы, 16 px
+│▌▶ Өлшеу                   █ │  ← таңдалған жол инверсиямен
+│   Баптаулар               │ │
+│   Журнал                  │ │  ← әр жол ≈ 12 px
+│   Ақпарат                 ▼ │  ← оң жақта айналдыру жолағы
+└────────────────────────────┘</div>
+<ul>
+<li>Жоғарғы жолда тақырып және батарея немесе уақыт.</li>
+<li>Астында 3–4 тармақ, таңдалғаны инверсиямен көрсетіледі (ақ фонда қара мәтін).</li>
+<li>Шрифт кемінде 8 px, сөздер қысқа.</li>
+<li>Экран тек бір нәрсе өзгергенде қайта сызылады (u8g2 кітапханасы, буфер).</li>
+</ul>
+<h4>Энкодерді оңтайландыру</h4>
+<ul>
+<li><strong>Дірілді сүзу (debounce):</strong> механикалық контакт бір басқанда бірнеше сигнал береді. Батырма үшін 20–50 мс күтеміз; энкодер үшін күй кестесін (Gray-код) немесе үзілісті (interrupt) және 1–5 мс сүзгіні қолданамыз; аппараттық RC-сүзгі (10 кОм + 10–100 нФ) қоюға болады.</li>
+<li><strong>Үдеу:</strong> энкодерді тез бұрағанда мән 5 немесе 10 қадаммен өзгереді.</li>
+<li><strong>Кері байланыс:</strong> курсор бірден жылжиды; зуммер қысқа «тық» дыбысын шығарады; сақтағанда «✓» белгісі шығады; ұзақ басқанда толатын жолақ көрсетіледі.</li>
+<li><strong>Экранды қорғау:</strong> OLED күйіп кетпеуі үшін жарықтықты азайту және ұйқы режимі.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q41"><h3><span class="n">41</span>CLI қате хабарламасының дизайны</h3>
+<p class="ask">Пайдаланушы терминалда tool --fiel data.txt деп қате енгізді. Түсінікті қате хабарламасын, түзету ұсынысын және автотолтыру мүмкіндігін қамтитын CLI утилитасының жауап дизайнын ұсыныңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> жақсы қате хабары үш нәрсені айтады: не дұрыс емес, қалай түзетуге болады және қайдан көмек алуға болады. Автотолтыру қатені болдырмайды: Tab басқанда опция атауы өздігінен толады.</p>
+<h4>Ұсынылатын жауап</h4>
 <div class="code"><button class="cp" type="button">Көшіру</button><pre><code>$ tool --fiel data.txt
 error: '--fiel' деген опция жоқ
 
-  Мүмкін, мынаны айтқыңыз келді: --file
+  Мүмкін, мынаны айтқыңыз келді:  --file
 
   Дұрыс түрі:  tool --file data.txt
-  Анықтама:    tool --help
-</code></pre></div>
-<p><strong>Дизайн принциптері:</strong></p>
+  Анықтама:    tool --help</code></pre></div>
+<h4>Дизайн принциптері</h4>
 <ul>
-<li><strong>Түсінікті хабар:</strong> не дұрыс емес екенін нақты атау (опция атауы тырнақшада), stderr-ге шығару, қызыл түспен «error» сөзін ерекшелеу (терминал түсті қолдаса).</li>
-<li><strong>Түзету ұсынысы:</strong> Левенштейн қашықтығы ≤ 2 болатын белгілі опцияларды іздеу («fiel» → «file», қашықтық 2) және дайын дұрыс команданы көрсету.</li>
-<li><strong>Шығу коды:</strong> <code>2</code> (дұрыс емес қолдану), скрипттер үшін маңызды.</li>
-<li><strong>Автотолтыру:</strong> <code>tool completion bash|zsh|fish</code> командасы shell-completion скриптін береді; Tab басқанда <code>--f</code> → <code>--file</code>, файл атаулары да толтырылады.</li>
-<li>Қосымша: интерактивті режимде «Түзетілген команданы орындау керек пе? [y/N]» сұрағы.</li>
-</ul></div></article><article class="q" id="q42"><h3><span class="n">42</span>Нильсен эвристикалары бойынша үш мәселе</h3><div class="a"><p>Бағалау шкаласы (0–4): 0 – мәселе емес, 1 – косметикалық, 2 – кіші, 3 – маңызды, 4 – апатты. Үш фактор: <strong>жиілік</strong> (қаншалықты жиі кездеседі), <strong>әсер</strong> (жеңу қаншалықты қиын), <strong>қайталануы / тұрақтылығы</strong> (пайдаланушы үйреніп, айналып өте ала ма).</p>
+<li><strong>Түсінікті хабар:</strong> не дұрыс емес екенін нақты атау (қате опция тырнақшада); хабарды stderr-ге шығару; терминал түсті қолдаса, «error» сөзін қызылмен бөлу.</li>
+<li><strong>Түзету ұсынысы:</strong> бағдарлама белгілі опциялардың ішінен ең ұқсасын іздейді (Левенштейн қашықтығы ≤ 2). «fiel» мен «file» арасындағы айырма 2 әріп, сондықтан <code>--file</code> ұсынылады. Дұрыс команда толық жазылып көрсетіледі.</li>
+<li><strong>Шығу коды:</strong> <code>2</code> («дұрыс емес қолдану»). Бұл скрипттер үшін маңызды: олар қатені код арқылы біледі.</li>
+<li><strong>Автотолтыру:</strong> <code>tool completion bash|zsh|fish</code> командасы автотолтыру скриптін береді. Содан кейін <code>--f</code> жазып Tab басса, <code>--file</code> болып толады. Файл атаулары да толтырылады.</li>
+<li><strong>Қосымша:</strong> интерактивті режимде «Түзетілген команданы орындау керек пе? [y/N]» деп сұрауға болады.</li>
+</ul>
+</div></article>
+
+<article class="q" id="q42"><h3><span class="n">42</span>Нильсен эвристикалары бойынша үш мәселе</h3>
+<p class="ask">Интерфейсте үш мәселе анықталды: әрекетті болдырмау мүмкіндігі жоқ; жүйенің күйі көрінбейді; терминология пайдаланушыға түсініксіз. а) Әр мәселені Нильсеннің 10 эвристикасының біріне сәйкестендіріңіз. ә) Әрқайсысының маңыздылығын 0–4 шкаласымен бағалап, үш факторға (жиілік, әсер, қайталануы) сүйеніп негіздеңіз. б) Әр мәселеге түзету ұсыныңыз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> болдырмаудың жоқтығы – 3-эвристика (бағасы 3). Күйдің көрінбеуі – 1-эвристика (бағасы 3). Түсініксіз сөздер – 2-эвристика (бағасы 2).</p>
+<p><strong>0–4 шкаласы:</strong> 0 – мәселе емес; 1 – тек сыртқы көрінісі; 2 – кішкентай мәселе; 3 – маңызды мәселе; 4 – апатты мәселе, міндетті түрде түзету керек.</p>
+<p><strong>Үш фактор:</strong> <em>жиілік</em> – қаншалықты жиі кездеседі; <em>әсер</em> – адамға қаншалықты кедергі келтіреді; <em>қайталануы</em> – адам үйреніп, оны айналып өте ала ма, әлде әр жолы қайта кездесе ме.</p>
 <div class="tw"><table class="stack">
-<thead>
-<tr>
-<th>Мәселе</th>
-<th>а) Эвристика</th>
-<th>ә) Маңыздылығы және негіздеме</th>
-<th>б) Түзету</th>
-</tr>
-</thead>
+<thead><tr><th>Мәселе</th><th>а) Эвристика</th><th>ә) Баға және негіздеме</th><th>б) Түзету</th></tr></thead>
 <tbody>
-<tr>
-<td>Әрекетті болдырмау мүмкіндігі жоқ</td>
-<td>№3 Пайдаланушы бақылауы мен еркіндігі</td>
-<td><strong>3</strong> – жиілігі орташа, бірақ әсері үлкен (деректер жоғалады), пайдаланушы айналып өте алмайды</td>
-<td>«Болдырмау» (Undo) батырмасы, жоюдан бұрын растау, toast-та 5 с «Қайтару», қоқыс себеті</td>
-</tr>
-<tr>
-<td>Жүйенің күйі көрінбейді</td>
-<td>№1 Жүйе күйінің көрінуі</td>
-<td><strong>3</strong> – әр әрекетте кездеседі, қайталап басу мен қателерге әкеледі</td>
-<td>Жүктеу индикаторы, прогресс-бар, «Сақталды» хабары, батырманы басылған күйге келтіру</td>
-</tr>
-<tr>
-<td>Терминология түсініксіз</td>
-<td>№2 Жүйе мен нақты әлемнің сәйкестігі</td>
-<td><strong>2</strong> – жиі кездеседі, бірақ пайдаланушы уақыт өте үйренеді, әсері орташа</td>
-<td>Пайдаланушы тіліндегі сөздер, техникалық терминдерге tooltip, глоссарий, мәтінді пайдаланушылармен тексеру</td>
-</tr>
-</tbody>
-</table></div></div></article><article class="q" id="q43"><h3><span class="n">43</span>SUS индексін есептеу</h3><div class="a"><p>Жауаптар: 4, 2, 5, 1, 4, 2, 5, 2, 4, 1.</p>
-<p><strong>а) Әр сұрақтың үлесі:</strong></p>
-<div class="tw"><table class="">
-<thead>
-<tr>
-<th>Сұрақ</th>
-<th>Жауап</th>
-<th>Ереже</th>
-<th>Үлес</th>
-</tr>
-</thead>
+<tr><td>Әрекетті болдырмау мүмкіндігі жоқ</td><td>№3 Пайдаланушы бақылауы мен еркіндігі</td><td><strong>3</strong> – жиі кездеспейді, бірақ әсері үлкен (деректер жоғалады), ал адам оны айналып өте алмайды</td><td>«Болдырмау» (Undo) батырмасы; жоюдан бұрын растау; 5 секунд тұратын «Қайтару» хабарламасы; себет</td></tr>
+<tr><td>Жүйенің күйі көрінбейді</td><td>№1 Жүйе күйінің көрінуі</td><td><strong>3</strong> – әр әрекетте кездеседі; адам батырманы қайта-қайта басып, қате жібереді</td><td>Жүктеу белгісі, пайызы бар жолақ, «Сақталды» хабары, басылған батырманың күйі өзгеруі</td></tr>
+<tr><td>Терминология түсініксіз</td><td>№2 Жүйе мен нақты әлемнің сәйкестігі</td><td><strong>2</strong> – жиі кездеседі, бірақ адам уақыт өте келе үйреніп алады; әсері орташа</td><td>Пайдаланушының сөздерін қолдану; техникалық терминге қалқымалы түсіндірме (tooltip) немесе сөздік; мәтінді пайдаланушылармен тексеру</td></tr>
+</tbody></table></div>
+</div></article>
+
+<article class="q" id="q43"><h3><span class="n">43</span>SUS индексін есептеу</h3>
+<p class="ask">Қатысушының SUS сауалнамасындағы жауаптары (1–10 сұрақтар бойынша): 4, 2, 5, 1, 4, 2, 5, 2, 4, 1. а) Әр сұрақтың үлесін есептеңіз (тақ сұрақтар: жауап − 1; жұп сұрақтар: 5 − жауап). ә) SUS индексін есептеңіз (үлестер сомасы × 2,5). б) Нәтижені түсіндіріңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> үлестердің қосындысы 34, ал SUS = 34 × 2,5 = <b>85</b>. Бұл орташа деңгейден (68) әлдеқайда жоғары, яғни «өте жақсы» нәтиже.</p>
+<p><em>Неге екі түрлі ереже бар:</em> тақ сұрақтар жақсы қасиет туралы («Жүйені қолдану оңай»), сондықтан жоғары баға жақсы. Жұп сұрақтар жаман қасиет туралы («Жүйе тым күрделі»), сондықтан төмен баға жақсы. Ереже екеуін бір бағытқа келтіреді.</p>
+<h4>а) Әр сұрақтың үлесі</h4>
+<div class="tw"><table>
+<thead><tr><th>Сұрақ</th><th>Жауап</th><th>Ереже</th><th>Үлес</th></tr></thead>
 <tbody>
-<tr>
-<td>1</td>
-<td>4</td>
-<td>4 − 1</td>
-<td>3</td>
-</tr>
-<tr>
-<td>2</td>
-<td>2</td>
-<td>5 − 2</td>
-<td>3</td>
-</tr>
-<tr>
-<td>3</td>
-<td>5</td>
-<td>5 − 1</td>
-<td>4</td>
-</tr>
-<tr>
-<td>4</td>
-<td>1</td>
-<td>5 − 1</td>
-<td>4</td>
-</tr>
-<tr>
-<td>5</td>
-<td>4</td>
-<td>4 − 1</td>
-<td>3</td>
-</tr>
-<tr>
-<td>6</td>
-<td>2</td>
-<td>5 − 2</td>
-<td>3</td>
-</tr>
-<tr>
-<td>7</td>
-<td>5</td>
-<td>5 − 1</td>
-<td>4</td>
-</tr>
-<tr>
-<td>8</td>
-<td>2</td>
-<td>5 − 2</td>
-<td>3</td>
-</tr>
-<tr>
-<td>9</td>
-<td>4</td>
-<td>4 − 1</td>
-<td>3</td>
-</tr>
-<tr>
-<td>10</td>
-<td>1</td>
-<td>5 − 1</td>
-<td>4</td>
-</tr>
-</tbody>
-</table></div>
-<p>Тақ сұрақтар: 3 + 4 + 3 + 4 + 3 = 17; жұп сұрақтар: 3 + 4 + 3 + 3 + 4 = 17. <strong>Барлығы: 34.</strong></p>
-<p><strong>ә) SUS = 34 × 2,5 = 85.</strong></p>
-<p><strong>б) Түсіндіру:</strong> орташа SUS ≈ 68. 85 одан айтарлықтай жоғары – «өте жақсы» деңгей (Сауро–Льюис шкаласы бойынша A+, ≈ 90+ процентиль). Қатысушы жүйені қолдануға оңай, тұтас деп бағалады. Бірақ бұл бір қатысушының пікірі; сенімді қорытынды үшін кемінде 5–10+ қатысушының орташасы керек.</p></div></article><article class="q" id="q44"><h3><span class="n">44</span>A/B тестілеу</h3><div class="a"><p><strong>Конверсия = тапсырыстар / келушілер × 100%</strong></p>
+<tr><td>1 (тақ)</td><td>4</td><td>4 − 1</td><td>3</td></tr>
+<tr><td>2 (жұп)</td><td>2</td><td>5 − 2</td><td>3</td></tr>
+<tr><td>3 (тақ)</td><td>5</td><td>5 − 1</td><td>4</td></tr>
+<tr><td>4 (жұп)</td><td>1</td><td>5 − 1</td><td>4</td></tr>
+<tr><td>5 (тақ)</td><td>4</td><td>4 − 1</td><td>3</td></tr>
+<tr><td>6 (жұп)</td><td>2</td><td>5 − 2</td><td>3</td></tr>
+<tr><td>7 (тақ)</td><td>5</td><td>5 − 1</td><td>4</td></tr>
+<tr><td>8 (жұп)</td><td>2</td><td>5 − 2</td><td>3</td></tr>
+<tr><td>9 (тақ)</td><td>4</td><td>4 − 1</td><td>3</td></tr>
+<tr><td>10 (жұп)</td><td>1</td><td>5 − 1</td><td>4</td></tr>
+</tbody></table></div>
+<div class="calc">Тақ сұрақтар:  3 + 4 + 3 + 4 + 3 = 17
+Жұп сұрақтар:  3 + 4 + 3 + 3 + 4 = 17
+Барлығы:       17 + 17 = 34</div>
+<h4>ә) SUS индексі</h4>
+<div class="calc">SUS = 34 × 2,5 = 85</div>
+<h4>б) Түсіндіру</h4>
 <ul>
-<li>A: 200 / 4000 = <strong>5,0%</strong></li>
-<li>B: 260 / 4000 = <strong>6,5%</strong></li>
-<li>Абсолютті айырма: +1,5 пайыздық тармақ; салыстырмалы өсім: 1,5 / 5,0 = <strong>+30%</strong></li>
+<li>SUS нәтижесі 0-ден 100-ге дейін болады. Орташа нәтиже ≈ 68.</li>
+<li>85 орташадан әлдеқайда жоғары. Бұл «өте жақсы» деңгей: Sauro–Lewis шкаласы бойынша A+, яғни жүйелердің шамамен 90–95%-ынан жақсы.</li>
+<li>Қатысушы жүйені қолдануға оңай, түсінікті және біртұтас деп бағалады.</li>
+<li>Бірақ бұл бір ғана адамның пікірі. Сенімді қорытынды үшін кемінде 5–10 қатысушының орташа нәтижесі керек.</li>
 </ul>
-<p><strong>Статистикалық маңыздылық (екі пропорцияның z-тесті):</strong></p>
+</div></article>
+
+<article class="q" id="q44"><h3><span class="n">44</span>A/B тестілеу</h3>
+<p class="ask">A/B тестілеуде A нұсқасында 4000 келушіден 200-і, B нұсқасында 4000 келушіден 260-ы тапсырысты рәсімдеді. Конверсияны есептеп, нәтижені салыстырыңыз және шешім қабылдау алдында қандай қосымша тексерулер (статистикалық маңыздылық, heatmap, сессия журналы) қажет екенін көрсетіңіз.</p>
+<div class="a">
+<p class="tl"><b>Қысқаша:</b> A нұсқасының конверсиясы – <b>5,0%</b>, B нұсқасынікі – <b>6,5%</b>. B нұсқасы 30%-ға жақсы, және бұл айырма кездейсоқ емес (p ≈ 0,004). Бірақ B-ны енгізуден бұрын нәтижені тағы бірнеше жолмен тексеру керек.</p>
+<h4>Конверсия</h4>
+<div class="calc">Конверсия = тапсырыс берген адамдар / барлық келушілер × 100%
+
+A:  200 / 4000 × 100% = 5,0%
+B:  260 / 4000 × 100% = 6,5%
+
+Айырма:      6,5 − 5,0 = 1,5 пайыздық тармақ
+Салыстырмалы: 1,5 / 5,0 = +30%</div>
+<h4>Статистикалық маңыздылық (екі пропорцияның z-тесті)</h4>
+<p><em>Мақсаты: айырма шынымен бар ма, әлде кездейсоқ шықты ма, соны тексеру.</em></p>
+<div class="calc">Ортақ үлес:  p = (200 + 260) / 8000 = 0,0575
+Қате (SE):   √[0,0575 × 0,9425 × (1/4000 + 1/4000)] ≈ 0,0052
+z = (0,065 − 0,050) / 0,0052 ≈ 2,88
+p-мәні ≈ 0,004  (&lt; 0,05)</div>
+<p><strong>Мағынасы:</strong> егер шын мәнінде A мен B бірдей болса, мұндай айырманың кездейсоқ шығу ықтималдығы 0,4% қана. Демек айырма шынайы. Айырманың 95% сенім аралығы шамамен +0,5-тен +2,5 пайыздық тармаққа дейін, ол нөлді қамтымайды.</p>
+<h4>Шешім қабылдау алдындағы тексерулер</h4>
 <ul>
-<li>Ортақ пропорция: p = (200 + 260) / 8000 = 0,0575</li>
-<li>SE = √[p(1 − p)(1/n₁ + 1/n₂)] = √[0,0575 · 0,9425 · (2/4000)] ≈ 0,0052</li>
-<li>z = (0,065 − 0,050) / 0,0052 ≈ <strong>2,88</strong>; p-мәні ≈ <strong>0,004</strong> &lt; 0,05</li>
-<li>Айырманың 95% сенім аралығы: ≈ [+0,5; +2,5] пайыздық тармақ (нөлді қамтымайды)</li>
+<li><strong>Статистикалық тексеру:</strong> алдын ала есептелген адам санына жеттік пе; тест кемінде бір толық апта жүрді ме, себебі демалыс күндері адамдар басқаша әрекет етеді; нәтижені күн сайын қарап, тестті ерте тоқтатпадық па; трафик шынымен 50/50 бөлінді ме.</li>
+<li><strong>Heatmap:</strong> B нұсқасында адамдардың назары шынымен керек элементке ауды ма; басылмайтын нәрсені басып жатқан жоқ па.</li>
+<li><strong>Сессия журналы:</strong> B нұсқасында жаңа қателер, тұрып қалу немесе артқа қайту пайда болмады ма; телефонда да, компьютерде де нәтиже бірдей ме.</li>
+<li><strong>Басқа метрикалар:</strong> конверсия өскенде орташа чек, тауар қайтару немесе қайта келу (retention) төмендеп кетпеді ме.</li>
 </ul>
-<p><strong>Қорытынды:</strong> B нұсқасы статистикалық маңызды түрде жақсы.</p>
-<p><strong>Шешім алдындағы қосымша тексерулер:</strong></p>
-<ul>
-<li><strong>Статистикалық:</strong> алдын ала есептелген іріктеу көлеміне жетті ме, тест толық апта(лар) жүрді ме (күндік ауытқулар), ерте тоқтату («peeking») болмады ма, трафик 50/50 дұрыс бөлінді ме (SRM тексеру).</li>
-<li><strong>Heatmap:</strong> B-дегі өзгеріс пайдаланушылар назарын шынымен мақсатты элементке аударды ма, жаңа «жалған» кликтер жоқ па.</li>
-<li><strong>Сессия журналы:</strong> B-де жаңа қателер, тұрып қалу, кері қайту бар ма; әртүрлі құрылғыларда (мобильді/десктоп) нәтиже бірдей ме.</li>
-<li><strong>Басқа метрикалар:</strong> орташа чек, қайтарулар, retention – конверсия өсіп, басқасы төмендемеді ме.</li>
-</ul></div></article></section>
+<p><strong>Қорытынды:</strong> сандар B нұсқасының жақсы екенін көрсетеді. Жоғарыдағы тексерулер де жақсы нәтиже берсе, B нұсқасын барлық пайдаланушыға енгізуге болады.</p>
+</div></article>
+</section>
+
 <p class="none" id="none">Ештеңе табылмады.</p>
 </div></main>
-<footer><div class="wrap">Есептердің сандық нәтижелері тексерілген. 36 және 40 сұрақтардағы Persona мен мәзір тармақтары – мысал ретінде ойдан алынған.</div></footer>
+<footer><div class="wrap">Есептердің сандық нәтижелері тексерілген. 36 және 40-сұрақтардағы Persona мен мәзір тармақтары мысал ретінде ойдан алынған.</div></footer>
 <button class="top" id="top" type="button" aria-label="Жоғарыға">↑</button>
 
 <script>
